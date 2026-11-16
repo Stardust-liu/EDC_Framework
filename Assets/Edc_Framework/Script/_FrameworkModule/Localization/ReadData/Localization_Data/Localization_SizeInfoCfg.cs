@@ -23,9 +23,9 @@ public class Localization_SizeInfoCfg : BaseLocalizationInfoCfg<Localization_Siz
         localizationInfo.Remove(key);
     }
 
-    public override void CleanLocalizationData()
+    public override void ClearLocalizationData()
     {
-        base.CleanLocalizationData();
+        base.ClearLocalizationData();
         localizationInfo?.Clear();
     }
 

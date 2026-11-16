@@ -24,9 +24,9 @@ public class Localization_TextInfoCfg : BaseLocalizationInfoCfg<Localization_Tex
         localizationInfo.Remove(key);
     }
 
-    public override void CleanLocalizationData()
+    public override void ClearLocalizationData()
     {
-        base.CleanLocalizationData();
+        base.ClearLocalizationData();
         localizationInfo?.Clear();
     }
 

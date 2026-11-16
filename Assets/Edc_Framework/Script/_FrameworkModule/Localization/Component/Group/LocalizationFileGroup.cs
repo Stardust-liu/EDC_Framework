@@ -1,4 +1,4 @@
-using System.Collections;
+using System;
 using System.Collections.Generic;
 using Cysharp.Threading.Tasks;
 using Sirenix.OdinInspector;
@@ -7,76 +7,71 @@ using UnityEngine;
 public class LocalizationFileGroup : MonoBehaviour, IAutoBindEvent
 {
     [LabelText("本地化文件列表")]
-    public TextAsset[] localizationCsvFiles;
-    public LocalizationGroup[] localizationGroups;
-    public bool isAutoLoadData;
-    private SystemLanguage currentLanguage;
-    private void Awake()
+    public List<TextAsset> localizationCsvFiles = new();
+    public List<LocalizationGroup> localizationGroups = new();
+    private LocalizationDataGroup localizationDataGroup;
+    private UniTaskCompletionSource loadCompletion;
+    private SystemLanguage currentShowLanguage = SystemLanguage.ChineseSimplified;
+    private bool isLoad;
+
+    private void OnEnable()
     {
-        if (FrameworkManager.isInitFinish && isAutoLoadData)
+        if (FrameworkManager.IsFrameworkReady)
         {
-            LoadInfo().Forget();
+            EnsureLoadedAsync().Forget();
         }
+    }
+
+    /// <summary>
+    /// 等待当前语言的本地化数据就绪。加载中时复用同一次请求。
+    /// </summary>
+    public UniTask EnsureLoadedAsync()
+    {
+        if (loadCompletion != null)
+        {
+            return loadCompletion.Task;
+        }
+
+        if (isLoad && currentShowLanguage == Hub.Localization.GetCurrentLanguage())
+        {
+            return UniTask.CompletedTask;
+        }
+
+        if (localizationDataGroup == null)
+        {
+            localizationDataGroup = new LocalizationDataGroup();
+            localizationDataGroup.InitInfo(localizationCsvFiles, Reset, LoadComplete);
+        }
+
+        var completion = new UniTaskCompletionSource();
+        loadCompletion = completion;
+        LoadAsync(completion).Forget();
+        return completion.Task;
+    }
+
+    private async UniTask LoadAsync(UniTaskCompletionSource completion)
+    {
+        try
+        {
+            await localizationDataGroup.LoadInfo();
+        }
+        catch (Exception exception)
+        {
+            isLoad = false;
+            loadCompletion = null;
+            completion.TrySetException(exception);
+            return;
+        }
+
+        loadCompletion = null;
+        completion.TrySetResult();
     }
 
     private void OnDestroy()
     {
-        if (FrameworkManager.isInitFinish)
+        if (FrameworkManager.IsFrameworkReady)
         {
-            RemoveLocalizationData(currentLanguage);
-        }
-    }
-
-    public async UniTask LoadInfo()
-    {
-        currentLanguage = Hub.Localization.GetCurrentLanguage();
-        this.AddListener_EnableDisable<ReadyChangeLanguage>(ChangeLanguage, gameObject);
-        await AddLocalizationData(currentLanguage);
-        LoadComplete();
-    }
-
-    private async void ChangeLanguage(ReadyChangeLanguage readyChangeLanguage)
-    {
-        Reset();
-        ClearLocalizationData(currentLanguage);
-        await AddLocalizationData(readyChangeLanguage.tagetLanguageId);
-        currentLanguage = Hub.Localization.GetCurrentLanguage();
-        LoadComplete();
-    }
-
-    /// <summary>
-    /// 添加数据
-    /// </summary>
-    private async UniTask AddLocalizationData(SystemLanguage systemLanguage)
-    {
-        var localization = Hub.Localization;
-        foreach (var item in localizationCsvFiles)
-        {
-            await localization.AddLocalizationData(item, systemLanguage);
-        }
-    }
-
-    /// <summary>
-    /// 移除数据
-    /// </summary>
-    private void RemoveLocalizationData(SystemLanguage systemLanguage)
-    {
-        var localization = Hub.Localization;
-        foreach (var item in localizationCsvFiles)
-        {
-            localization.RemoveLocalizationData(item, systemLanguage);
-        }
-    }
-
-    /// <summary>
-    /// 清除数据
-    /// </summary>
-    private void ClearLocalizationData(SystemLanguage systemLanguage)
-    {
-        var localization = Hub.Localization;
-        foreach (var item in localizationCsvFiles)
-        {
-            localization.ClearLocalizationData(item, systemLanguage);
+            localizationDataGroup?.OnDestroy();
         }
     }
 
@@ -96,6 +91,8 @@ public class LocalizationFileGroup : MonoBehaviour, IAutoBindEvent
     /// </summary>
     private void LoadComplete()
     {
+        isLoad =true;
+        currentShowLanguage = Hub.Localization.GetCurrentLanguage();
         foreach (var item in localizationGroups)
         {
             item.Init();

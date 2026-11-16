@@ -53,6 +53,8 @@ internal interface IResourcesModule
     /// </summary>
     T Get<T>(string key) where T : Object;
 
+    T TryGet<T>(string key) where T : Object;
+
     /// <summary>
     /// 释放资源持有者
     /// </summary>
@@ -101,6 +103,16 @@ internal class ResourcesModule : BaseIOCComponent, IResourcesModule, IResourceOw
     /// </summary>
     public T Get<T>(string key) where T : Object
     {
+        return Get<T>(key, isLogError: true);
+    }
+
+    public T TryGet<T>(string key) where T : Object
+    {
+        return Get<T>(key, isLogError: false);
+    }
+
+    private T Get<T>(string key, bool isLogError) where T : Object
+    {
         if (!string.IsNullOrEmpty(key))
         {
             if (loadedAssets.TryGetValue(key, out var value))
@@ -114,7 +126,10 @@ internal class ResourcesModule : BaseIOCComponent, IResourcesModule, IResourceOw
                     return value as T;
                 }
             }
-            Debug.LogError($"找不到{key}资源");
+            if (isLogError)
+            {
+                LogManager.LogError($"找不到{key}资源");
+            }
             return null;
         }
         else

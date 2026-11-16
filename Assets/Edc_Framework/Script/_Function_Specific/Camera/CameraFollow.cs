@@ -129,7 +129,7 @@ public class CameraFollow : BaseCamera<CameraFollow>
 
     protected override void Awake() {//保证最先加入LateUpdate列表
         base.Awake();
-        if(FrameworkManager.isInitFinish){
+        if(FrameworkManager.IsFrameworkReady){
             offset = cameraTransform.position - TargetOffsetPos;
             lastTargetOffsetPos = TargetOffsetPos;
             followState = FollowState.TriggerFollow;

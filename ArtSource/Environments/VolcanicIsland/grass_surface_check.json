@@ -1,0 +1,43 @@
+{
+  "native_file": "VolcanicIsland_Artpass_v4.blend",
+  "source_file": "VolcanicIsland_Artpass_v3.blend",
+  "source_sha256": "f1e9ae53d347b1ccb3ff7a367dbe53db4f964a3030666cbe65ca0a8cb59864d1",
+  "source_unchanged": true,
+  "unrelated_meshes_unchanged": true,
+  "saved_file_reopened": true,
+  "surfaces": [
+    {
+      "rock": "MainIsland_BasaltMass",
+      "grass": "MainIsland_GrassCap",
+      "rock_faces_removed": 6156,
+      "grass_faces_retained": 6156,
+      "max_matching_error_m": 0.0,
+      "combined_non_manifold_edges": 0,
+      "duplicate_faces": 0,
+      "closed_combined_surface": true,
+      "volume_m3": 1127261008.5614269
+    },
+    {
+      "rock": "SeaArch_Basalt",
+      "grass": "SeaArch_GrassCap",
+      "rock_faces_removed": 48,
+      "grass_faces_retained": 48,
+      "max_matching_error_m": 0.0,
+      "combined_non_manifold_edges": 0,
+      "duplicate_faces": 0,
+      "closed_combined_surface": true,
+      "volume_m3": 15782532.435761709
+    },
+    {
+      "rock": "SeaArch_CompanionNeedle",
+      "grass": "CompanionNeedle_Grass",
+      "rock_faces_removed": 1,
+      "grass_faces_retained": 1,
+      "max_matching_error_m": 0.0,
+      "combined_non_manifold_edges": 0,
+      "duplicate_faces": 0,
+      "closed_combined_surface": true,
+      "volume_m3": 233964.98254408324
+    }
+  ]
+}

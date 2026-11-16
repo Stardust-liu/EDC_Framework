@@ -46,14 +46,14 @@ public class AudioExample : MonoBehaviour
     /// 播放背景音乐1
     /// </summary>
     public void ClickPlayMusic1Btn(){
-        Hub.Audio.PlaysoundBg("BGM1");
+        Hub.Audio.PlaySoundBg("BGM1");
     }
 
     /// <summary>
     /// 播放背景音乐2
     /// </summary>
     public void ClickPlayMusic2Btn(){
-        Hub.Audio.PlaysoundBg("BGM2");
+        Hub.Audio.PlaySoundBg("BGM2");
     }
 
     /// <summary>

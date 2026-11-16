@@ -1,0 +1,43 @@
+{
+  "native_file": "VolcanicIsland_Artpass_v5.blend",
+  "source_file": "VolcanicIsland_Artpass_v4.blend",
+  "source_sha256": "5e4299a52016ace67840a1a7e45eb31f6190ebb1bc6e92074809645bd1258983",
+  "source_unchanged": true,
+  "unrelated_meshes_and_uvs_unchanged": true,
+  "transition_type": "Continuous slope/erosion mask on a welded single surface",
+  "surfaces": [
+    {
+      "object": "MainIsland_BasaltMass",
+      "faces": 11991,
+      "closed_manifold": true,
+      "duplicate_faces": 0,
+      "single_material_surface": true
+    },
+    {
+      "object": "SeaArch_Basalt",
+      "faces": 1248,
+      "closed_manifold": true,
+      "duplicate_faces": 0,
+      "single_material_surface": true
+    },
+    {
+      "object": "SeaArch_CompanionNeedle",
+      "faces": 23,
+      "closed_manifold": true,
+      "duplicate_faces": 0,
+      "single_material_surface": true
+    }
+  ],
+  "saved_file_reopened": true,
+  "closed_surface_orientation_verified": [
+    "MainIsland_BasaltMass",
+    "SeaArch_Basalt",
+    "SeaArch_CompanionNeedle"
+  ],
+  "paintable_coverage_layer": "TerrainCoverage",
+  "detail_target_world": [
+    1184.0150146484375,
+    786.5999755859375,
+    671.1892700195312
+  ]
+}

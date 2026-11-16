@@ -289,37 +289,48 @@ internal sealed class AssetResourceSet : IAssetResourceSet
     /// <summary>
     /// 添加并加载资源
     /// </summary>
-    public async UniTask LoadAsset(string keyName)
+    public UniTask LoadAsset(string keyName)
     {
         if (keyNames.Contains(keyName))
         {
             if (loadingTasks.TryGetValue(keyName, out var loadingTask))
             {
-                await loadingTask;
-                return;
+                return loadingTask;
             }
 
             LogManager.LogWarning($"已加载 {keyName} 资源");
-            return;
+            return UniTask.CompletedTask;
         }
-
         keyNames.Add(keyName);
-        var task = resources.Load(keyName).Preserve();
-        loadingTasks[keyName] = task;
+        var completion = new UniTaskCompletionSource();
+        loadingTasks[keyName] = completion.Task;
+        LoadAssetCore(keyName, completion).Forget();
+        return completion.Task;
+    }
+
+    private async UniTask LoadAssetCore(string keyName, UniTaskCompletionSource completion)
+    {
         try
         {
-            await task;
+            await resources.Load(keyName);
         }
-        catch
+        catch (System.Exception exception)
         {
             keyNames.Remove(keyName);
-            LogManager.LogWarning($"{keyName} 加载失败");
-            throw;
-        }
-        finally
-        {
             loadingTasks.Remove(keyName);
+            if (exception is System.OperationCanceledException cancelled)
+            {
+                completion.TrySetCanceled(cancelled.CancellationToken);
+            }
+            else
+            {
+                completion.TrySetException(exception);
+            }
+            LogManager.LogWarning($"{keyName} 加载失败");
+            return;
         }
+        loadingTasks.Remove(keyName);
+        completion.TrySetResult();
     }
 
     /// <summary>
@@ -353,6 +364,11 @@ internal sealed class AssetResourceSet : IAssetResourceSet
 
     internal T GetAsset<T>(string keyName, bool isLogWarning) where T : Object
     {
+        // A registered key can still be waiting for its shared load task.
+        if (loadingTasks.ContainsKey(keyName))
+        {
+            return null;
+        }
         if (!keyNames.Contains(keyName))
         {
             if (isLogWarning)
@@ -361,6 +377,6 @@ internal sealed class AssetResourceSet : IAssetResourceSet
             }
             return null;
         }
-        return resources.Get<T>(keyName);
+        return isLogWarning ? resources.Get<T>(keyName) : resources.TryGet<T>(keyName);
     }
 }

@@ -258,6 +258,7 @@ namespace XNodeEditor {
             foreach (var port in node.Ports)
                 foreach (var conn in port.GetConnections())
                     Undo.RecordObject(conn.node, "Delete Node");
+            NodeEditor.DestroyEditor(node);
             target.RemoveNode(node);
             Undo.DestroyObjectImmediate(node);
             if (NodeEditorPreferences.GetSettings().autoSave) AssetDatabase.SaveAssets();

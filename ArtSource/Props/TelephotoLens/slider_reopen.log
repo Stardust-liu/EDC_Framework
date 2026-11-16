@@ -1,0 +1,8 @@
+Blender 2.92.0 (hash 02948a2cab44 built 2021-02-25 09:31:14)
+Read blend: E:\GitHub\EDC_Framework\ArtSource\Props\TelephotoLens\ZoomLens_LowPoly_v3.blend
+Saved: 'E:\GitHub\EDC_Framework\ArtSource\Props\TelephotoLens\Preview_v3_SwitchMotionCheck.png'
+ Time: 00:00.03 (Saving: 00:00.01)
+
+SAVED_SLIDERS_OK {"native_file": "ZoomLens_LowPoly_v3.blend", "reopened": true, "original_zoom_action_retained": true, "zoom_independent": true, "front_extension_preserved": true, "switches": [{"paddle": "Lens_Switch_Upper", "independent": true, "continuous_and_clamped": true, "travel_mm": 6}, {"paddle": "Lens_Switch_Middle", "independent": true, "continuous_and_clamped": true, "travel_mm": 6}, {"paddle": "Lens_Switch_Lower", "independent": true, "continuous_and_clamped": true, "travel_mm": 6}], "preview": {"file": "Switches_Preview_v3.mp4", "size": [544, 640], "frames": 61, "fps": 15, "extracted_frame": 29}}
+
+Blender quit

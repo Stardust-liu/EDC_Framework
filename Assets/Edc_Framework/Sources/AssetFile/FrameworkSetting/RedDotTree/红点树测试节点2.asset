@@ -21,7 +21,7 @@ MonoBehaviour:
     values:
     - _fieldName: childNode
       _node: {fileID: -7126033993634893112}
-      _typeQualifiedName: RedDotTreeBaseNode[], Assembly-CSharp, Version=0.0.0.0,
+      _typeQualifiedName: RedDotTreeBaseNode[], EdcFramework.Runtime, Version=0.0.0.0,
         Culture=neutral, PublicKeyToken=null
       connections:
       - fieldName: lastNode
@@ -36,19 +36,19 @@ MonoBehaviour:
       _dynamic: 0
     - _fieldName: lastNode
       _node: {fileID: -7126033993634893112}
-      _typeQualifiedName: RedDotTreeBaseNode, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
-        PublicKeyToken=null
+      _typeQualifiedName: RedDotTreeBaseNode, EdcFramework.Runtime, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null
       connections: []
       _direction: 0
       _connectionType: 0
       _typeConstraint: 0
       _dynamic: 0
   lastNode: {fileID: 0}
-  isActive: 1
-  lastIsActiveState: 1
+  isActive: 0
+  lastIsActiveState: 0
+  activeCount: 0
   childNode: []
   node: 2
-  activeCount: 0
 --- !u!114 &-6468291831146042125
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -69,8 +69,8 @@ MonoBehaviour:
     values:
     - _fieldName: lastNode
       _node: {fileID: -6468291831146042125}
-      _typeQualifiedName: RedDotTreeBaseNode, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
-        PublicKeyToken=null
+      _typeQualifiedName: RedDotTreeBaseNode, EdcFramework.Runtime, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null
       connections:
       - fieldName: childNode
         node: {fileID: -7126033993634893112}
@@ -80,8 +80,8 @@ MonoBehaviour:
       _typeConstraint: 0
       _dynamic: 0
   lastNode: {fileID: -7126033993634893112}
-  isActive: 1
-  lastIsActiveState: 1
+  isActive: 0
+  lastIsActiveState: 0
   leafNode: 3002
   isSetDirty: 0
 --- !u!114 &11400000
@@ -120,8 +120,8 @@ MonoBehaviour:
     values:
     - _fieldName: lastNode
       _node: {fileID: 3384047366534131467}
-      _typeQualifiedName: RedDotTreeBaseNode, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
-        PublicKeyToken=null
+      _typeQualifiedName: RedDotTreeBaseNode, EdcFramework.Runtime, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null
       connections:
       - fieldName: childNode
         node: {fileID: -7126033993634893112}
@@ -131,7 +131,7 @@ MonoBehaviour:
       _typeConstraint: 0
       _dynamic: 0
   lastNode: {fileID: -7126033993634893112}
-  isActive: 1
-  lastIsActiveState: 1
+  isActive: 0
+  lastIsActiveState: 0
   leafNode: 3001
   isSetDirty: 0

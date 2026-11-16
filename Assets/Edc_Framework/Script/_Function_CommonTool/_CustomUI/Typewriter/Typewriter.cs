@@ -1,7 +1,5 @@
 using System;
 using System.Collections;
-using System.Collections.Generic;
-using System.Text;
 using TMPro;
 using UnityEngine;
 
@@ -11,46 +9,82 @@ public class Typewriter : MonoBehaviour
     [SerializeField]
     private TextMeshProUGUI contentText;
     private WaitForSeconds waitForSeconds;
-    private IEnumerator typeWriterEffect;
-    private readonly StringBuilder contentData = new();
+    private Coroutine typeWriterEffect;
+
+    public void SetContentText(TextMeshProUGUI text)
+    {
+        contentText = text;
+    }
 
     /// <summary>
-    /// 开始输出文字
+    /// 按完整内容排版，再逐字显示文字。速度参数为每个字符的间隔秒数。
     /// </summary>
-    public void StartTypeWriterEffect(string content, float _displaySpeed, Action callBack = null){
-        if(displaySpeed != _displaySpeed){
+    public void StartTypeWriterEffect(string content, float _displaySpeed, Action callBack = null)
+    {
+        StopTypeWriterEffect();
+        content ??= string.Empty;
+
+        if (contentText == null)
+        {
+            callBack?.Invoke();
+            return;
+        }
+
+        contentText.text = content;
+        contentText.maxVisibleCharacters = 0;
+        contentText.useMaxVisibleDescender = false;
+        contentText.ForceMeshUpdate();
+
+        int characterCount = contentText.textInfo.characterCount;
+        if (characterCount <= 1)
+        {
+            contentText.maxVisibleCharacters = int.MaxValue;
+            callBack?.Invoke();
+            return;
+        }
+
+        _displaySpeed = Mathf.Max(0f, _displaySpeed);
+        if (displaySpeed != _displaySpeed)
+        {
             displaySpeed = _displaySpeed;
             waitForSeconds = new WaitForSeconds(displaySpeed);
         }
-        typeWriterEffect = TypeWriterEffect(content, waitForSeconds, callBack);;
-        StartCoroutine(typeWriterEffect);
+
+        contentText.maxVisibleCharacters = 1;
+        typeWriterEffect = StartCoroutine(TypeWriterEffect(characterCount, waitForSeconds, callBack));
     }
 
     /// <summary>
     /// 停止输出文字
     /// </summary>
-    public void StopTypeWriterEffect(Action callBack = null){
-        if(typeWriterEffect != null){
+    public void StopTypeWriterEffect(Action callBack = null)
+    {
+        if (typeWriterEffect != null)
+        {
             StopCoroutine(typeWriterEffect);
-            callBack?.Invoke();
             typeWriterEffect = null;
+            callBack?.Invoke();
         }
     }
 
     /// <summary>
     /// 显示所有文字内容
     /// </summary>
-    public void DisplayAllContent(string _content){
-        contentText.text = _content;
-        if(typeWriterEffect != null){
-            typeWriterEffect = null;
+    public void DisplayAllContent(string _content)
+    {
+        StopTypeWriterEffect();
+        if (contentText != null)
+        {
+            contentText.text = _content ?? string.Empty;
+            contentText.maxVisibleCharacters = int.MaxValue;
         }
     }
 
     /// <summary>
     /// 是否正在进行文字输出
     /// </summary>
-    public bool IsTypeWriterEffectRunning(){
+    public bool IsTypeWriterEffectRunning()
+    {
         return typeWriterEffect != null;
     }
 
@@ -58,20 +92,16 @@ public class Typewriter : MonoBehaviour
    /// <summary>
    /// 文字输出效果
    /// </summary>
-    private IEnumerator TypeWriterEffect(string content, WaitForSeconds displaySpeed, Action callBack = null){
-        int showIndex = 0;
-        int endIndex = content.Length-1;
-        contentData.Clear();
-        contentData.Capacity = content.Length;
-        contentData.Append(content[0]);
-        contentText.text = contentData.ToString();
-        while(showIndex < endIndex){
+    private IEnumerator TypeWriterEffect(int characterCount, WaitForSeconds displaySpeed, Action callBack = null)
+    {
+        while (contentText.maxVisibleCharacters < characterCount)
+        {
             yield return displaySpeed;
-            showIndex++;
-            contentData.Append(content[showIndex]);
-            contentText.text = contentData.ToString();
+            contentText.maxVisibleCharacters++;
         }
-        callBack?.Invoke();
+
+        contentText.maxVisibleCharacters = int.MaxValue;
         typeWriterEffect = null;
+        callBack?.Invoke();
     }
 }

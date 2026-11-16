@@ -27,12 +27,6 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 11f3cc5ecaf242c4492302f92b78721c
-    m_Address: Click_Example
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Example_Audio
-    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e550139d5b5ed7a4cbfc10249ad169bf
     m_Address: BGM1
     m_ReadOnly: 0

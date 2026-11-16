@@ -5,17 +5,15 @@ using Sirenix.OdinInspector;
 
 [NodeTint(0.4f, 0.25f, 0.4f)]
 [NodeWidth(400)]
-[CreateNodeMenu("RedDotTree/LeafNode")]
+[CreateNodeMenu("EDC Framework/RedDotTree/叶子节点")]
 public class RedDotTree_LeafNode : RedDotTreeBaseNode
 {
     public RedDotLeafNode leafNode;
     [HideInInspector]
     public bool isSetDirty;
-    public override bool IshavelastNode{ get {return true;}}
 
     public override string GetNodeTitle()
     {
-        Debug.Log(lastNode == null);
         return "叶子节点";
     }
     

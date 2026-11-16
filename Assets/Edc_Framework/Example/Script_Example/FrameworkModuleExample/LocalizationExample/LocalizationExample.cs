@@ -8,7 +8,7 @@ public class LocalizationExample : MonoBehaviour
     public Button set_zh_Hans;
     public Button set_en;
     public RectTransform mark;
-    private LocalizationManager localization;
+    private LocalizationModule localization;
 
     void Start()
     {

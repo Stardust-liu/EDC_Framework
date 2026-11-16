@@ -1,0 +1,1713 @@
+Blender 2.92.0 (hash 02948a2cab44 built 2021-02-25 09:31:14)
+Read blend: E:\GitHub\EDC_Framework\ArtSource\Props\TelephotoLens\ZoomLens_LowPoly_v3.blend
+Fra:1 Mem:28.23M (Peak 28.68M) | Time:00:01.30 | Syncing Lens_ROOT
+Fra:1 Mem:28.23M (Peak 28.68M) | Time:00:01.30 | Syncing Zoom_CTRL
+Fra:1 Mem:28.23M (Peak 28.68M) | Time:00:01.30 | Syncing FrontBarrel_SLIDE
+Fra:1 Mem:28.23M (Peak 28.68M) | Time:00:01.30 | Syncing Lens_Body
+Fra:1 Mem:37.52M (Peak 45.24M) | Time:00:02.30 | Syncing Lens_ZoomRing
+Fra:1 Mem:37.65M (Peak 45.24M) | Time:00:02.30 | Syncing Lens_WhiteInnerBarrel
+Fra:1 Mem:37.69M (Peak 45.24M) | Time:00:02.30 | Syncing Lens_FrontHousing
+Fra:1 Mem:37.91M (Peak 45.24M) | Time:00:02.30 | Syncing Lens_FrontRim
+Fra:1 Mem:37.98M (Peak 45.24M) | Time:00:02.30 | Syncing Lens_FrontGlass
+Fra:1 Mem:38.09M (Peak 45.24M) | Time:00:02.30 | Syncing SwitchAssembly_ROOT
+Fra:1 Mem:38.09M (Peak 45.24M) | Time:00:02.30 | Syncing Lens_SwitchHousing
+Fra:1 Mem:38.15M (Peak 45.24M) | Time:00:02.30 | Syncing Switch_Upper_CTRL
+Fra:1 Mem:38.15M (Peak 45.24M) | Time:00:02.30 | Syncing Lens_Switch_Upper
+Fra:1 Mem:38.17M (Peak 45.24M) | Time:00:02.30 | Syncing Switch_Middle_CTRL
+Fra:1 Mem:38.17M (Peak 45.24M) | Time:00:02.30 | Syncing Lens_Switch_Middle
+Fra:1 Mem:38.19M (Peak 45.24M) | Time:00:02.30 | Syncing Switch_Lower_CTRL
+Fra:1 Mem:38.19M (Peak 45.24M) | Time:00:02.30 | Syncing Lens_Switch_Lower
+Fra:1 Mem:38.21M (Peak 45.24M) | Time:00:02.30 | Syncing STUDIO_Ground
+Fra:1 Mem:38.22M (Peak 45.24M) | Time:00:02.30 | Syncing STUDIO_Key
+Fra:1 Mem:38.22M (Peak 45.24M) | Time:00:02.30 | Syncing STUDIO_Fill
+Fra:1 Mem:38.22M (Peak 45.24M) | Time:00:02.30 | Syncing STUDIO_Rim
+Fra:1 Mem:38.22M (Peak 45.24M) | Time:00:02.30 | Syncing STUDIO_Camera
+Fra:1 Mem:37.80M (Peak 45.24M) | Time:00:02.34 | Rendering 1 / 32 samples
+Fra:1 Mem:37.28M (Peak 45.24M) | Time:00:02.80 | Rendering 26 / 32 samples
+Fra:1 Mem:37.28M (Peak 45.24M) | Time:00:02.80 | Rendering 32 / 32 samples
+Append frame 1
+ Time: 00:03.12 (Saving: 00:00.31)
+
+Fra:3 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:3 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:3 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:3 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:3 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:3 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:3 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:3 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:3 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:3 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing SwitchAssembly_ROOT
+Fra:3 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_SwitchHousing
+Fra:3 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Upper_CTRL
+Fra:3 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Upper
+Fra:3 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:3 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:3 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:3 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:3 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:3 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:3 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:3 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:3 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:3 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:3 Mem:37.28M (Peak 45.24M) | Time:00:00.07 | Rendering 26 / 32 samples
+Fra:3 Mem:37.28M (Peak 45.24M) | Time:00:00.08 | Rendering 32 / 32 samples
+Append frame 3
+ Time: 00:00.12 (Saving: 00:00.02)
+
+Fra:5 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:5 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:5 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:5 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:5 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:5 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:5 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:5 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:5 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:5 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:5 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:5 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:5 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:5 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:5 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:5 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:5 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:5 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:5 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Key
+Fra:5 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Fill
+Fra:5 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Rim
+Fra:5 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Camera
+Fra:5 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:5 Mem:37.28M (Peak 45.24M) | Time:00:00.06 | Rendering 26 / 32 samples
+Fra:5 Mem:37.28M (Peak 45.24M) | Time:00:00.07 | Rendering 32 / 32 samples
+Append frame 5
+ Time: 00:00.10 (Saving: 00:00.02)
+
+Fra:7 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:7 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:7 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:7 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:7 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:7 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:7 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:7 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:7 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:7 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing SwitchAssembly_ROOT
+Fra:7 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_SwitchHousing
+Fra:7 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Upper_CTRL
+Fra:7 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Upper
+Fra:7 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:7 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:7 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:7 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:7 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:7 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:7 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:7 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:7 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:7 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:7 Mem:37.28M (Peak 45.24M) | Time:00:00.06 | Rendering 26 / 32 samples
+Fra:7 Mem:37.28M (Peak 45.24M) | Time:00:00.07 | Rendering 32 / 32 samples
+Append frame 7
+ Time: 00:00.11 (Saving: 00:00.02)
+
+Fra:9 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:9 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:9 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:9 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:9 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:9 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:9 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:9 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:9 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:9 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:9 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:9 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:9 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:9 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:9 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:9 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:9 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:9 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:9 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:9 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:9 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:9 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:9 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:9 Mem:37.28M (Peak 45.24M) | Time:00:00.06 | Rendering 26 / 32 samples
+Fra:9 Mem:37.28M (Peak 45.24M) | Time:00:00.07 | Rendering 32 / 32 samples
+Append frame 9
+ Time: 00:00.10 (Saving: 00:00.02)
+
+Fra:11 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:11 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:11 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:11 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:11 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:11 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:11 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:11 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:11 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:11 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:11 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:11 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:11 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:11 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:11 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:11 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:11 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:11 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:11 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Key
+Fra:11 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Fill
+Fra:11 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Rim
+Fra:11 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Camera
+Fra:11 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:11 Mem:37.28M (Peak 45.24M) | Time:00:00.06 | Rendering 26 / 32 samples
+Fra:11 Mem:37.28M (Peak 45.24M) | Time:00:00.07 | Rendering 32 / 32 samples
+Append frame 11
+ Time: 00:00.10 (Saving: 00:00.02)
+
+Fra:13 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:13 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:13 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:13 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:13 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:13 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:13 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:13 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:13 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:13 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:13 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:13 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:13 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:13 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:13 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:13 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:13 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:13 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:13 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Key
+Fra:13 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Fill
+Fra:13 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Rim
+Fra:13 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Camera
+Fra:13 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:13 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 26 / 32 samples
+Fra:13 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 13
+ Time: 00:00.09 (Saving: 00:00.02)
+
+Fra:15 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:15 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:15 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:15 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:15 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:15 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:15 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:15 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:15 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:15 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:15 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:15 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:15 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:15 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:15 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:15 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:15 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:15 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:15 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Key
+Fra:15 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Fill
+Fra:15 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Rim
+Fra:15 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Camera
+Fra:15 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:15 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 26 / 32 samples
+Fra:15 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 15
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:17 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:17 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:17 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:17 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:17 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:17 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:17 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:17 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:17 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:17 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:17 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:17 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:17 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:17 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:17 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:17 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:17 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:17 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:17 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:17 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:17 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:17 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:17 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:17 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:17 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 17
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:19 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:19 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:19 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:19 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:19 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:19 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:19 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:19 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:19 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:19 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:19 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:19 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Upper_CTRL
+Fra:19 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Upper
+Fra:19 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:19 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:19 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:19 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:19 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:19 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:19 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:19 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:19 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:19 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:19 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 26 / 32 samples
+Fra:19 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 19
+ Time: 00:00.09 (Saving: 00:00.02)
+
+Fra:21 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:21 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:21 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:21 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:21 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:21 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:21 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:21 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:21 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:21 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing SwitchAssembly_ROOT
+Fra:21 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_SwitchHousing
+Fra:21 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Upper_CTRL
+Fra:21 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Upper
+Fra:21 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:21 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:21 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:21 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:21 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:21 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:21 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:21 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:21 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:21 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:21 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 26 / 32 samples
+Fra:21 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 21
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:23 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:23 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:23 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:23 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:23 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:23 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:23 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:23 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:23 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:23 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:23 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:23 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:23 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:23 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:23 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:23 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:23 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:23 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:23 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Key
+Fra:23 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Fill
+Fra:23 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Rim
+Fra:23 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Camera
+Fra:23 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:23 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:23 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 23
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:25 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:25 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:25 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:25 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:25 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:25 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:25 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:25 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:25 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:25 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:25 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:25 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:25 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:25 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:25 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:25 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:25 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:25 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:25 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:25 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:25 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:25 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:25 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:25 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:25 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 25
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:27 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:27 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:27 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:27 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:27 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:27 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:27 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:27 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:27 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:27 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:27 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:27 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:27 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:27 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:27 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:27 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:27 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:27 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:27 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:27 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:27 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:27 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:27 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:27 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:27 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 27
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:29 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:29 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:29 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:29 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:29 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:29 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:29 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:29 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:29 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:29 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:29 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:29 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:29 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:29 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:29 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:29 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:29 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:29 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:29 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:29 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:29 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:29 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:29 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:29 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:29 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 29
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:31 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:31 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:31 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:31 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:31 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:31 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:31 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:31 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:31 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:31 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:31 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:31 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:31 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:31 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:31 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:31 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:31 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:31 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:31 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Key
+Fra:31 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Fill
+Fra:31 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Rim
+Fra:31 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Camera
+Fra:31 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:31 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:31 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 31
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:33 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:33 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:33 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:33 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:33 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:33 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:33 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:33 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:33 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:33 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:33 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:33 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:33 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:33 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:33 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:33 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:33 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:33 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:33 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Key
+Fra:33 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Fill
+Fra:33 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Rim
+Fra:33 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Camera
+Fra:33 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:33 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:33 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 33
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:35 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:35 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:35 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:35 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:35 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:35 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:35 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:35 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:35 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:35 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:35 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:35 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:35 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:35 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:35 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:35 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:35 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:35 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:35 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:35 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:35 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:35 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:35 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:35 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:35 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 35
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:37 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:37 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:37 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:37 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:37 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:37 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:37 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:37 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:37 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:37 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:37 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:37 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:37 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:37 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:37 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:37 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:37 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:37 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:37 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:37 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:37 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:37 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:37 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:37 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:37 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 37
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:39 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:39 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:39 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:39 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:39 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:39 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:39 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:39 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:39 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:39 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:39 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:39 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:39 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:39 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:39 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:39 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:39 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:39 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:39 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Key
+Fra:39 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Fill
+Fra:39 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Rim
+Fra:39 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Camera
+Fra:39 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:39 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:39 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 32 / 32 samples
+Append frame 39
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:41 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:41 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:41 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:41 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:41 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:41 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:41 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:41 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:41 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:41 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:41 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:41 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:41 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:41 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:41 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:41 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:41 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:41 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:41 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:41 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:41 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:41 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:41 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:41 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:41 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 41
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:43 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:43 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:43 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:43 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:43 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:43 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:43 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:43 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:43 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:43 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:43 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:43 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:43 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:43 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:43 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:43 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:43 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:43 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:43 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Key
+Fra:43 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Fill
+Fra:43 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:43 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:43 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:43 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:43 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 43
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:45 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:45 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:45 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:45 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:45 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:45 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:45 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:45 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:45 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:45 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:45 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:45 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:45 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:45 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:45 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:45 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:45 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:45 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:45 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:45 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:45 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:45 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:45 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:45 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:45 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 45
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:47 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:47 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:47 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:47 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:47 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:47 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:47 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:47 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:47 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:47 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:47 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:47 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:47 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:47 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:47 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:47 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:47 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:47 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:47 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:47 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:47 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:47 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:47 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:47 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:47 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 47
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:49 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:49 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:49 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:49 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:49 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:49 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:49 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:49 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:49 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:49 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:49 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:49 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Upper_CTRL
+Fra:49 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Upper
+Fra:49 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:49 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:49 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:49 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:49 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:49 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:49 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:49 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:49 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:49 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:49 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:49 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 49
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:51 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:51 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:51 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:51 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:51 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:51 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:51 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:51 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:51 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:51 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:51 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:51 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:51 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:51 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:51 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:51 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:51 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:51 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:51 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:51 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:51 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:51 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:51 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:51 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:51 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 51
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:53 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:53 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:53 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:53 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:53 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:53 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:53 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:53 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:53 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:53 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:53 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:53 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:53 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:53 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:53 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:53 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:53 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:53 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:53 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:53 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:53 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:53 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:53 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:53 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:53 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 53
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:55 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:55 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:55 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:55 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:55 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:55 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:55 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:55 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:55 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:55 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing SwitchAssembly_ROOT
+Fra:55 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_SwitchHousing
+Fra:55 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Upper_CTRL
+Fra:55 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Upper
+Fra:55 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:55 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:55 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:55 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:55 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:55 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:55 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:55 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:55 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:55 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:55 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:55 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 55
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:57 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:57 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:57 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:57 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:57 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:57 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:57 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:57 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:57 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:57 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:57 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:57 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:57 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:57 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:57 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:57 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:57 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:57 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:57 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:57 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:57 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:57 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:57 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:57 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:57 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 57
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:59 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:59 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:59 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:59 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:59 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:59 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:59 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:59 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:59 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:59 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:59 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:59 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:59 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:59 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:59 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:59 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:59 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:59 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:59 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:59 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:59 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:59 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:59 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:59 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:59 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 59
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:61 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:61 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:61 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:61 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:61 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:61 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:61 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:61 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:61 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:61 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:61 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:61 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Upper_CTRL
+Fra:61 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Upper
+Fra:61 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:61 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:61 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:61 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:61 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:61 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:61 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:61 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:61 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:61 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:61 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:61 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 61
+ Time: 00:00.09 (Saving: 00:00.03)
+
+Fra:63 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:63 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:63 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:63 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:63 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:63 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:63 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:63 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:63 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:63 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:63 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:63 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Upper_CTRL
+Fra:63 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Upper
+Fra:63 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:63 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:63 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:63 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:63 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:63 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:63 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:63 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:63 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:63 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:63 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:63 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 63
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:65 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:65 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:65 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:65 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:65 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:65 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:65 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:65 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:65 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:65 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:65 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:65 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:65 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:65 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:65 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:65 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:65 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:65 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:65 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:65 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:65 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:65 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:65 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:65 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:65 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 65
+ Time: 00:00.10 (Saving: 00:00.04)
+
+Fra:67 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:67 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:67 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:67 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:67 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:67 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:67 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:67 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:67 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:67 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:67 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:67 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:67 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:67 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:67 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:67 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:67 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:67 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:67 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:67 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:67 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:67 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:67 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:67 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:67 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 67
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:69 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:69 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:69 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:69 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:69 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:69 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:69 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:69 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:69 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:69 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:69 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:69 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:69 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:69 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:69 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:69 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:69 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:69 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:69 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Key
+Fra:69 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Fill
+Fra:69 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Rim
+Fra:69 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Camera
+Fra:69 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:69 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:69 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 69
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:71 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:71 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:71 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:71 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:71 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:71 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:71 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:71 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:71 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:71 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing SwitchAssembly_ROOT
+Fra:71 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_SwitchHousing
+Fra:71 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Upper_CTRL
+Fra:71 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Upper
+Fra:71 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:71 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:71 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:71 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:71 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:71 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:71 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:71 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:71 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:71 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:71 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 26 / 32 samples
+Fra:71 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 71
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:73 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:73 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:73 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:73 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:73 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:73 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:73 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:73 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:73 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:73 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:73 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:73 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Upper_CTRL
+Fra:73 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Upper
+Fra:73 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:73 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:73 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:73 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:73 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:73 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:73 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:73 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:73 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:73 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:73 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 26 / 32 samples
+Fra:73 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 73
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:75 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:75 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:75 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:75 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:75 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:75 Mem:37.65M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_WhiteInnerBarrel
+Fra:75 Mem:37.69M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_FrontHousing
+Fra:75 Mem:37.91M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_FrontRim
+Fra:75 Mem:37.99M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_FrontGlass
+Fra:75 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing SwitchAssembly_ROOT
+Fra:75 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_SwitchHousing
+Fra:75 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Upper_CTRL
+Fra:75 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Upper
+Fra:75 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:75 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:75 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:75 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:75 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:75 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:75 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:75 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:75 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:75 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:75 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 26 / 32 samples
+Fra:75 Mem:37.28M (Peak 45.24M) | Time:00:00.06 | Rendering 32 / 32 samples
+Append frame 75
+ Time: 00:00.09 (Saving: 00:00.02)
+
+Fra:77 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:77 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:77 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:77 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:77 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:77 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:77 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:77 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:77 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:77 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing SwitchAssembly_ROOT
+Fra:77 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_SwitchHousing
+Fra:77 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Upper_CTRL
+Fra:77 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Upper
+Fra:77 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:77 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:77 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:77 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:77 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:77 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:77 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:77 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:77 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:77 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:77 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:77 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 77
+ Time: 00:00.09 (Saving: 00:00.03)
+
+Fra:79 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:79 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:79 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:79 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:79 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:79 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:79 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:79 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:79 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:79 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing SwitchAssembly_ROOT
+Fra:79 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_SwitchHousing
+Fra:79 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Upper_CTRL
+Fra:79 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Upper
+Fra:79 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:79 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:79 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:79 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:79 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:79 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:79 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:79 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:79 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:79 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:79 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 26 / 32 samples
+Fra:79 Mem:37.28M (Peak 45.24M) | Time:00:00.06 | Rendering 32 / 32 samples
+Append frame 79
+ Time: 00:00.09 (Saving: 00:00.02)
+
+Fra:81 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:81 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:81 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:81 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:81 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:81 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:81 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:81 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:81 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:81 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:81 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:81 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Upper_CTRL
+Fra:81 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Upper
+Fra:81 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:81 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:81 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:81 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:81 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:81 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:81 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:81 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:81 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:81 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:81 Mem:37.28M (Peak 45.24M) | Time:00:00.06 | Rendering 26 / 32 samples
+Fra:81 Mem:37.28M (Peak 45.24M) | Time:00:00.06 | Rendering 32 / 32 samples
+Append frame 81
+ Time: 00:00.10 (Saving: 00:00.03)
+
+Fra:83 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:83 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:83 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:83 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:83 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:83 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:83 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:83 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:83 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:83 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:83 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:83 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:83 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:83 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:83 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:83 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:83 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:83 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:83 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:83 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:83 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:83 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:83 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:83 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 26 / 32 samples
+Fra:83 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 83
+ Time: 00:00.10 (Saving: 00:00.03)
+
+Fra:85 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:85 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:85 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:85 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:85 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:85 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:85 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:85 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:85 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:85 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:85 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:85 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:85 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:85 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:85 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:85 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:85 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:85 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:85 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Key
+Fra:85 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Fill
+Fra:85 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Rim
+Fra:85 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Camera
+Fra:85 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:85 Mem:37.28M (Peak 45.24M) | Time:00:00.06 | Rendering 26 / 32 samples
+Fra:85 Mem:37.28M (Peak 45.24M) | Time:00:00.06 | Rendering 32 / 32 samples
+Append frame 85
+ Time: 00:00.11 (Saving: 00:00.03)
+
+Fra:87 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:87 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:87 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:87 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:87 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:87 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:87 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:87 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:87 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:87 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:87 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:87 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:87 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:87 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:87 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:87 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:87 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:87 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:87 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Key
+Fra:87 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Fill
+Fra:87 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Rim
+Fra:87 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Camera
+Fra:87 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:87 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:87 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 87
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:89 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:89 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:89 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:89 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:89 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:89 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:89 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:89 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:89 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:89 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:89 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:89 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Upper_CTRL
+Fra:89 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Upper
+Fra:89 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:89 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:89 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:89 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:89 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:89 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:89 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:89 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:89 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:89 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:89 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:89 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 89
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:91 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:91 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:91 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:91 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:91 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:91 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:91 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:91 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:91 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:91 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:91 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:91 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:91 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:91 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:91 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:91 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:91 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:91 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:91 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Key
+Fra:91 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Fill
+Fra:91 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Rim
+Fra:91 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Camera
+Fra:91 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:91 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:91 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 91
+ Time: 00:00.10 (Saving: 00:00.02)
+
+Fra:93 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:93 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:93 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:93 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:93 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:93 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:93 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:93 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:93 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:93 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing SwitchAssembly_ROOT
+Fra:93 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_SwitchHousing
+Fra:93 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Upper_CTRL
+Fra:93 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Upper
+Fra:93 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:93 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:93 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:93 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:93 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:93 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:93 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:93 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:93 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:93 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:93 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:93 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 93
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:95 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:95 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:95 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:95 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:95 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:95 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:95 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:95 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:95 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:95 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:95 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:95 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:95 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:95 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:95 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:95 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:95 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:95 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:95 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Key
+Fra:95 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Fill
+Fra:95 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Rim
+Fra:95 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Camera
+Fra:95 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:95 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:95 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 95
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:97 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:97 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:97 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:97 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:97 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:97 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:97 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:97 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:97 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:97 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing SwitchAssembly_ROOT
+Fra:97 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_SwitchHousing
+Fra:97 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Upper_CTRL
+Fra:97 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Upper
+Fra:97 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:97 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:97 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:97 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:97 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:97 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:97 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:97 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:97 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:97 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:97 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:97 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 97
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:99 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:99 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:99 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:99 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:99 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:99 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:99 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:99 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:99 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:99 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:99 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:99 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:99 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:99 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:99 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:99 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:99 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:99 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:99 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:99 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:99 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:99 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:99 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:99 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:99 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 99
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:101 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:101 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:101 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:101 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:101 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:101 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:101 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:101 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:101 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:101 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing SwitchAssembly_ROOT
+Fra:101 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_SwitchHousing
+Fra:101 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Upper_CTRL
+Fra:101 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Upper
+Fra:101 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:101 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:101 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:101 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:101 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:101 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:101 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:101 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:101 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:101 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:101 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:101 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 101
+ Time: 00:00.09 (Saving: 00:00.02)
+
+Fra:103 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:103 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:103 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:103 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:103 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:103 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:103 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:103 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:103 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:103 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:103 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:103 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:103 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:103 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:103 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:103 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:103 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:103 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:103 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Key
+Fra:103 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Fill
+Fra:103 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Rim
+Fra:103 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:103 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:103 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:103 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 103
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:105 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:105 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:105 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:105 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:105 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:105 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:105 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:105 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:105 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:105 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:105 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:105 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:105 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:105 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:105 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:105 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:105 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:105 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:105 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:105 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:105 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:105 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:105 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:105 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:105 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 105
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:107 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:107 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:107 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:107 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:107 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:107 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:107 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:107 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:107 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:107 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:107 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:107 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:107 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:107 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:107 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:107 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:107 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:107 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:107 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Key
+Fra:107 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Fill
+Fra:107 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Rim
+Fra:107 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Camera
+Fra:107 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:107 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:107 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 107
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:109 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:109 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:109 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:109 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:109 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:109 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:109 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:109 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:109 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:109 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:109 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:109 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:109 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:109 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:109 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:109 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:109 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:109 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:109 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:109 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:109 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:109 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:109 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:109 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:109 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 109
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:111 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:111 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:111 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:111 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:111 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:111 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:111 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:111 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:111 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:111 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing SwitchAssembly_ROOT
+Fra:111 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_SwitchHousing
+Fra:111 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Upper_CTRL
+Fra:111 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Upper
+Fra:111 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:111 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:111 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:111 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:111 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:111 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:111 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:111 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:111 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:111 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:111 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:111 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 111
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:113 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:113 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:113 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:113 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:113 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:113 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:113 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:113 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:113 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:113 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing SwitchAssembly_ROOT
+Fra:113 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_SwitchHousing
+Fra:113 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Upper_CTRL
+Fra:113 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Upper
+Fra:113 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:113 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:113 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:113 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:113 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:113 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:113 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:113 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:113 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:113 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:113 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:113 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 113
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:115 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:115 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:115 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:115 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:115 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:115 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:115 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:115 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:115 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:115 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:115 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:115 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:115 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:115 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:115 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:115 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:115 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:115 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:115 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:115 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:115 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:115 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:115 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:115 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:115 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 115
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:117 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:117 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:117 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:117 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:117 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:117 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:117 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:117 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:117 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:117 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:117 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:117 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Upper_CTRL
+Fra:117 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Upper
+Fra:117 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:117 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:117 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:117 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:117 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:117 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:117 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:117 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:117 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:117 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:117 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:117 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 117
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:119 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:119 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:119 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:119 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:119 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:119 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:119 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:119 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:119 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:119 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing SwitchAssembly_ROOT
+Fra:119 Mem:38.09M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_SwitchHousing
+Fra:119 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Upper_CTRL
+Fra:119 Mem:38.15M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Upper
+Fra:119 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Middle_CTRL
+Fra:119 Mem:38.17M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Middle
+Fra:119 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Switch_Lower_CTRL
+Fra:119 Mem:38.19M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Switch_Lower
+Fra:119 Mem:38.21M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Ground
+Fra:119 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Key
+Fra:119 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Fill
+Fra:119 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Rim
+Fra:119 Mem:38.22M (Peak 45.24M) | Time:00:00.00 | Syncing STUDIO_Camera
+Fra:119 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:119 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:119 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 119
+ Time: 00:00.08 (Saving: 00:00.02)
+
+Fra:121 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ROOT
+Fra:121 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Zoom_CTRL
+Fra:121 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing FrontBarrel_SLIDE
+Fra:121 Mem:37.23M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_Body
+Fra:121 Mem:37.52M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_ZoomRing
+Fra:121 Mem:37.65M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_WhiteInnerBarrel
+Fra:121 Mem:37.69M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontHousing
+Fra:121 Mem:37.91M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontRim
+Fra:121 Mem:37.99M (Peak 45.24M) | Time:00:00.00 | Syncing Lens_FrontGlass
+Fra:121 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing SwitchAssembly_ROOT
+Fra:121 Mem:38.09M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_SwitchHousing
+Fra:121 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Upper_CTRL
+Fra:121 Mem:38.15M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Upper
+Fra:121 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Middle_CTRL
+Fra:121 Mem:38.17M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Middle
+Fra:121 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Switch_Lower_CTRL
+Fra:121 Mem:38.19M (Peak 45.24M) | Time:00:00.01 | Syncing Lens_Switch_Lower
+Fra:121 Mem:38.21M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Ground
+Fra:121 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Key
+Fra:121 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Fill
+Fra:121 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Rim
+Fra:121 Mem:38.22M (Peak 45.24M) | Time:00:00.01 | Syncing STUDIO_Camera
+Fra:121 Mem:37.80M (Peak 45.24M) | Time:00:00.01 | Rendering 1 / 32 samples
+Fra:121 Mem:37.28M (Peak 45.24M) | Time:00:00.04 | Rendering 26 / 32 samples
+Fra:121 Mem:37.28M (Peak 45.24M) | Time:00:00.05 | Rendering 32 / 32 samples
+Append frame 121
+ Time: 00:00.08 (Saving: 00:00.02)
+
+SWITCH_PREVIEW_DONE E:\GitHub\EDC_Framework\ArtSource\Props\TelephotoLens\Switches_Preview_v3.mp4
+
+Blender quit

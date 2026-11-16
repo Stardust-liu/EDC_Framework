@@ -13,7 +13,7 @@ where T : BaseCamera<T>
 
     protected virtual void Awake() {
         Instance = GetComponent<T>();
-        if(FrameworkManager.isInitFinish){
+        if(FrameworkManager.IsFrameworkReady){
             var position = cameraTransform.position;
             var rotation = cameraTransform.rotation;
             cameraTransform = FrameworkManager.MainCamera.transform;
@@ -24,7 +24,7 @@ where T : BaseCamera<T>
 
     protected virtual void OnDestroy()
     {
-        if(FrameworkManager.isInitFinish && isEnableCamera){
+        if(FrameworkManager.IsFrameworkReady && isEnableCamera){
             DisableCamera();
         }
     }

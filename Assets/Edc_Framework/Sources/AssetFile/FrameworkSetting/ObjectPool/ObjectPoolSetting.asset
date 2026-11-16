@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: ObjectPoolSetting
   m_EditorClassIdentifier: 
   serializationData:
-    SerializedFormat: 0
+    SerializedFormat: 2
     SerializedBytes: 
     ReferencedUnityObjects: []
     SerializedBytesString: 
@@ -31,3 +31,9 @@ MonoBehaviour:
   - name: TestPoolObj
     info:
       keyName: TestPoolObj
+  - name: ComicsPanelItem
+    info:
+      keyName: ComicsPanelItem
+  - name: ComicsDialogueItem
+    info:
+      keyName: ComicsDialogueItem

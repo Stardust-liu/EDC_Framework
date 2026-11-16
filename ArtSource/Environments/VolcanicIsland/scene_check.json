@@ -1,0 +1,352 @@
+{
+  "native_file": "VolcanicIsland_LowPoly_v1.blend",
+  "metres": true,
+  "main_summit_m": 880,
+  "camera_lens_mm": 24,
+  "mesh_count": 68,
+  "triangles": 46920,
+  "meshes": [
+    {
+      "name": "Atmosphere_SeaHaze",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Coast_Buttress_00",
+      "vertices": 35,
+      "triangles": 66
+    },
+    {
+      "name": "Coast_Buttress_00_Grass",
+      "vertices": 7,
+      "triangles": 5
+    },
+    {
+      "name": "Coast_Buttress_01",
+      "vertices": 35,
+      "triangles": 66
+    },
+    {
+      "name": "Coast_Buttress_01_Grass",
+      "vertices": 7,
+      "triangles": 5
+    },
+    {
+      "name": "Coast_Buttress_02",
+      "vertices": 35,
+      "triangles": 66
+    },
+    {
+      "name": "Coast_Buttress_02_Grass",
+      "vertices": 7,
+      "triangles": 5
+    },
+    {
+      "name": "Coast_Buttress_03",
+      "vertices": 35,
+      "triangles": 66
+    },
+    {
+      "name": "Coast_Buttress_03_Grass",
+      "vertices": 7,
+      "triangles": 5
+    },
+    {
+      "name": "Coast_Buttress_04",
+      "vertices": 35,
+      "triangles": 66
+    },
+    {
+      "name": "Coast_Buttress_04_Grass",
+      "vertices": 7,
+      "triangles": 5
+    },
+    {
+      "name": "Coast_Buttress_05",
+      "vertices": 35,
+      "triangles": 66
+    },
+    {
+      "name": "Coast_Buttress_05_Grass",
+      "vertices": 7,
+      "triangles": 5
+    },
+    {
+      "name": "Coast_Buttress_06",
+      "vertices": 35,
+      "triangles": 66
+    },
+    {
+      "name": "Coast_Buttress_06_Grass",
+      "vertices": 7,
+      "triangles": 5
+    },
+    {
+      "name": "Coast_Buttress_07",
+      "vertices": 35,
+      "triangles": 66
+    },
+    {
+      "name": "Coast_Buttress_07_Grass",
+      "vertices": 7,
+      "triangles": 5
+    },
+    {
+      "name": "Coast_Buttress_08",
+      "vertices": 35,
+      "triangles": 66
+    },
+    {
+      "name": "Coast_Buttress_08_Grass",
+      "vertices": 7,
+      "triangles": 5
+    },
+    {
+      "name": "Coast_Buttress_09",
+      "vertices": 35,
+      "triangles": 66
+    },
+    {
+      "name": "Coast_Buttress_09_Grass",
+      "vertices": 7,
+      "triangles": 5
+    },
+    {
+      "name": "DistantIsland_00_Land",
+      "vertices": 154,
+      "triangles": 304
+    },
+    {
+      "name": "DistantIsland_01_Land",
+      "vertices": 154,
+      "triangles": 304
+    },
+    {
+      "name": "DistantIsland_02_Land",
+      "vertices": 154,
+      "triangles": 304
+    },
+    {
+      "name": "MainIsland_BasaltMass",
+      "vertices": 594,
+      "triangles": 1184
+    },
+    {
+      "name": "MainIsland_BrokenShoreFoam",
+      "vertices": 132,
+      "triangles": 92
+    },
+    {
+      "name": "MainIsland_GrassCap",
+      "vertices": 640,
+      "triangles": 320
+    },
+    {
+      "name": "Mist_DistantCloudBelt",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Mist_MainIslandBackSlope",
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "name": "Ocean_FarHorizon",
+      "vertices": 4,
+      "triangles": 2
+    },
+    {
+      "name": "Ocean_PolygonalNearWater",
+      "vertices": 21025,
+      "triangles": 41472
+    },
+    {
+      "name": "SeaArch_Basalt",
+      "vertices": 141,
+      "triangles": 278
+    },
+    {
+      "name": "SeaArch_BrokenShoreFoam",
+      "vertices": 40,
+      "triangles": 20
+    },
+    {
+      "name": "SeaArch_CompanionNeedle",
+      "vertices": 40,
+      "triangles": 76
+    },
+    {
+      "name": "SeaArch_CompanionNeedle_Grass",
+      "vertices": 8,
+      "triangles": 6
+    },
+    {
+      "name": "SeaArch_GrassCap",
+      "vertices": 21,
+      "triangles": 20
+    },
+    {
+      "name": "ShoreRock_00",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_01",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_02",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_03",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_04",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_05",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_06",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_07",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_08",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_09",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_10",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_11",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_12",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_13",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_14",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_15",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_16",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_17",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_18",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_19",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_20",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_21",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_22",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_23",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_24",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_25",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_26",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_27",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_28",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_29",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_30",
+      "vertices": 30,
+      "triangles": 56
+    },
+    {
+      "name": "ShoreRock_31",
+      "vertices": 30,
+      "triangles": 56
+    }
+  ],
+  "arch_boolean_applied": true,
+  "external_images": 0
+}

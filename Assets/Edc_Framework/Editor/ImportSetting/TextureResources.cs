@@ -9,39 +9,37 @@ public class TextureResources : AssetPostprocessor
 {
     private HashSet<string> postprocessorRangePath = new()
     {
-        "Assets/Game/Sources",
-        "Assets/DemoExample/Sources"
+        "Assets/Game",
+        "Assets/DemoExample"
     };
 
 
-    public void OnPostprocessTexture(Texture2D texture)
+    private void OnPreprocessTexture()
     {
         var isNeedPostprocess = false;
-        foreach (var item in postprocessorRangePath)
+        foreach (var path in postprocessorRangePath)
         {
-            if (assetPath.StartsWith(item))
+            if (assetPath.StartsWith(path + "/", StringComparison.Ordinal))
             {
                 isNeedPostprocess = true;
                 break;
             }
         }
+
         if (!isNeedPostprocess)
         {
             return;
         }
-        var assetNameCutEnd = assetPath.LastIndexOf('/') + 1;
-        var assetName = assetPath.Substring(assetNameCutEnd, assetPath.LastIndexOf('.') - assetNameCutEnd);
-        var suffixNameCutEnd = assetName.LastIndexOf('_');
-        var identifierName = "";
-        if (suffixNameCutEnd != -1)
-        {
-            identifierName = assetName.Substring(suffixNameCutEnd);
 
-        }
+        var assetName = Path.GetFileNameWithoutExtension(assetPath);
+        var suffixIndex = assetName.LastIndexOf('_');
+        var suffixName = suffixIndex >= 0
+            ? assetName.Substring(suffixIndex)
+            : string.Empty;
+
         var textureImporter = (TextureImporter)assetImporter;
-        textureImporter.textureType = SetTextureType(identifierName);
+        textureImporter.textureType = SetTextureType(suffixName);
     }
-
     /// <summary>
     /// 设置图片种类
     /// </summary>

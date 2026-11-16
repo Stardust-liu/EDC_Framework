@@ -12,12 +12,12 @@ public static class HotUpdateLoader
     private const string HotUpdateDllFileName = HotUpdateAssemblyName + ".dll.bytes";
     private const string HotUpdateEntryTypeName = "HotUpdateEntry";
     private const string HotUpdateInitMethodName = "Init";
+    private const string HotUpdatePrepareMethodName = "PrepareAsync";
     private const string HotUpdateReadyMethodName = "ReadyRegisteredModules";
     private const string HotUpdateEnterGameMethodName = "EnterGame";
     private const string HotUpdateQuitMethodName = "Quit";
 
     private static Assembly hotUpdateAssembly;
-    private static bool hasLoadAttempted;
 
     public static async UniTask Load()
     {
@@ -26,8 +26,11 @@ public static class HotUpdateLoader
             return;
         }
 
-        hasLoadAttempted = true;
         hotUpdateAssembly = await LoadHotUpdateAssembly();
+        if (hotUpdateAssembly == null)
+        {
+            throw new InvalidOperationException($"HotUpdate assembly load failed: {HotUpdateAssemblyName}");
+        }
     }
 
     /// <summary>
@@ -95,6 +98,11 @@ public static class HotUpdateLoader
         return InvokeHotUpdateMethod(HotUpdateInitMethodName, startInfo);
     }
 
+    public static UniTask PrepareAsync()
+    {
+        return InvokeHotUpdateMethod(HotUpdatePrepareMethodName);
+    }
+
     public static UniTask ReadyRegisteredModules()
     {
         return InvokeHotUpdateMethod(HotUpdateReadyMethodName);
@@ -132,19 +140,13 @@ public static class HotUpdateLoader
     {
         if (hotUpdateAssembly == null)
         {
-            if (!hasLoadAttempted)
-            {
-                LogManager.LogError($"HotUpdate entry can not be called before loading assembly: {HotUpdateEntryTypeName}.{methodName}");
-            }
-
-            return;
+            throw new InvalidOperationException($"HotUpdate assembly is not loaded: {HotUpdateEntryTypeName}.{methodName}");
         }
 
         var method = GetHotUpdateEntryMethod(methodName, parameterTypes);
         if (method == null)
         {
-            LogManager.LogError($"HotUpdate entry not found: {HotUpdateEntryTypeName}.{methodName}");
-            return;
+            throw new MissingMethodException(HotUpdateEntryTypeName, methodName);
         }
 
         object result;
@@ -154,13 +156,11 @@ public static class HotUpdateLoader
         }
         catch (TargetInvocationException exception)
         {
-            LogManager.LogError($"HotUpdate entry failed: {HotUpdateEntryTypeName}.{methodName}\n{exception.InnerException ?? exception}");
-            return;
+            throw new InvalidOperationException($"HotUpdate entry failed: {HotUpdateEntryTypeName}.{methodName}", exception.InnerException ?? exception);
         }
         catch (Exception exception)
         {
-            LogManager.LogError($"HotUpdate entry failed: {HotUpdateEntryTypeName}.{methodName}\n{exception}");
-            return;
+            throw new InvalidOperationException($"HotUpdate entry failed: {HotUpdateEntryTypeName}.{methodName}", exception);
         }
 
         if (result is UniTask task)

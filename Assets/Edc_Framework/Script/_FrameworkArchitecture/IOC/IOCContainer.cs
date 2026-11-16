@@ -26,17 +26,31 @@ where TSingle : IOCContainer<TSingle>, new()
     /// <summary>
     /// 初始化
     /// </summary>
-    public static async UniTask Init()
+    public static void Init()
     {
-        await Instance.InitContainer();
+        Instance.InitContainer();
     }
 
     /// <summary>
     /// 初始化
     /// </summary>
-    public static async UniTask Init(FrameworkManager frameworkManager)
+    public static void Init(FrameworkManager frameworkManager)
     {
-        await Instance.InitContainer(frameworkManager);
+        Instance.InitContainer(frameworkManager);
+    }
+
+    /// <summary>
+    /// 执行异步逻辑
+    /// </summary>
+    public static async UniTask PrepareAsync()
+    {
+        var tasks = new UniTask[iocDictionary.Count];
+        var index = 0;
+        foreach (var module in iocDictionary.Values)
+        {
+            tasks[index++] = module.PrepareAsync();
+        }
+        await UniTask.WhenAll(tasks);
     }
 
     /// <summary>
@@ -61,8 +75,8 @@ where TSingle : IOCContainer<TSingle>, new()
         Instance.GameQuit();
     }
 
-    protected virtual UniTask InitContainer(){return UniTask.CompletedTask;}
-    protected virtual UniTask InitContainer(FrameworkManager frameworkManager){return UniTask.CompletedTask;}
+    protected virtual void InitContainer(){}
+    protected virtual void InitContainer(FrameworkManager frameworkManager){}
     private void GameQuit()
     {
         var values = new List<IIOCComponent>(iocDictionary.Values);

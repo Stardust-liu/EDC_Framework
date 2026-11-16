@@ -42,6 +42,9 @@ namespace XNodeEditor {
         }
 
         private void OnDisable() {
+            NodeEditor.DestroyEditors(this);
+            NodeGraphEditor.DestroyEditors(this);
+
             // Cache portConnectionPoints before serialization starts
             int count = portConnectionPoints.Count;
             _references = new NodePortReference[count];

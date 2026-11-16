@@ -1,0 +1,86 @@
+{
+  "blender_version": "2.92.0",
+  "units": "metres",
+  "root_origin": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "objects": [
+    {
+      "name": "SDCard_Body",
+      "vertices": 482,
+      "triangles": 948,
+      "non_manifold_edges": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_radians": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_layers": 1
+    },
+    {
+      "name": "SDCard_GoldContacts",
+      "vertices": 216,
+      "triangles": 396,
+      "non_manifold_edges": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_radians": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_layers": 1
+    },
+    {
+      "name": "SDCard_WriteProtect",
+      "vertices": 104,
+      "triangles": 204,
+      "non_manifold_edges": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_radians": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_layers": 1
+    },
+    {
+      "name": "SDCard_Label",
+      "vertices": 40,
+      "triangles": 76,
+      "non_manifold_edges": 0,
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rotation_radians": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "uv_layers": 1
+    }
+  ],
+  "exported": false,
+  "bounds_mm": [
+    24.000000208616257,
+    32.00000151991844,
+    2.099999925121665
+  ],
+  "total_triangles": 1624
+}

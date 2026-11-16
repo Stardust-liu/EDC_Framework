@@ -104,7 +104,7 @@ public class FrameworkSetting : OdinMenuEditorWindow
             }
         }
         else{
-            if(FrameworkManager.isInitFinish){
+            if(FrameworkManager.IsFrameworkReady){
                 Hub.Localization.ChangeLanguage(selectedLanguage);
             }
             else{

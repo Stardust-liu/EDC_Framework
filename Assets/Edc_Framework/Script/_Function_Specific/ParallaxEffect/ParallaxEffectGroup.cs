@@ -32,7 +32,7 @@ public class ParallaxEffectGroup : MonoBehaviour, ILateUpdate, ISerializationCal
 
     private void OnDestroy()
     {
-        if(FrameworkManager.isInitFinish){
+        if(FrameworkManager.IsFrameworkReady){
             Hub.Update.RemoveLateUpdate(this);
         }
     }

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Default Local Group
+  m_EditorClassIdentifier: 
+  m_GroupName: Default Local Group
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 76a835c3d3e861d4b9c9bb9ebb91e7e6
+  m_SerializeEntries:
+  - m_GUID: 0814846cf352dd8489affdbc6fb5aa35
+    m_Address: Assets/Game/AVGDemo/Fonts/CN/SourceHanSansCN-Bold.ttf
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5e1bf3151e80a99479e47d925e233d2f
+    m_Address: Assets/Edc_Framework/Sources/Font/TextMeshPro/SHS_CN_Bold SDF/SHS_CN_Bold
+      SDF.asset
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 812c912afdf9b1245b0e44aad237d83c, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: ab1fe147d963ab54392c897299769690, type: 2}
+    - {fileID: 11400000, guid: 586ba32d008e4e740aa137f2e2514d00, type: 2}

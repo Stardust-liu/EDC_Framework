@@ -81,3 +81,30 @@ crashlytics-build.properties
 /[Aa]sset[Bb]undles/
 /[Hh]ybridCLRData/
 steam_appid.txt
+
+# Local AVG demo assets and hot-update source
+/Assets/Game/_Project/Avg_Demo/
+/Assets/Game/_Project/Avg_Demo.meta
+/Assets/Game/_ScriptHotUpdate/Avg_Demo/
+/Assets/Game/_ScriptHotUpdate/Avg_Demo.meta
+
+
+# Local Ace demo and AVG editor tools
+/Assets/Game/_Project/Ace_Demo/
+/Assets/Game/_Project/Ace_Demo.meta
+/Assets/Game/_ScriptHotUpdate/Ace_Demo/
+/Assets/Game/_ScriptHotUpdate/Ace_Demo.meta
+/Assets/Game/_Script/Editor/AVGDemo/
+/Assets/Game/_Script/Editor/AVGDemo.meta
+/Assets/Game/_Script/Editor/LineupCharacterPreviewSetup.cs
+/Assets/Game/_Script/Editor/LineupCharacterPreviewSetup.cs.meta
+/Assets/Game/_Script/Editor/DOTweenExitTrace.cs
+/Assets/Game/_Script/Editor/DOTweenExitTrace.cs.meta
+
+# Locally installed Odin Inspector and generated game assembly
+/Assets/Edc_Framework/Plugins/Sirenix/
+/Assets/Edc_Framework/Plugins/Sirenix.meta
+/Assets/Plugins/Sirenix/
+/Assets/Plugins/Sirenix.meta
+/Assets/StreamingAssets/HotUpdate_Game.dll.bytes
+/Assets/StreamingAssets/HotUpdate_Game.dll.bytes.meta

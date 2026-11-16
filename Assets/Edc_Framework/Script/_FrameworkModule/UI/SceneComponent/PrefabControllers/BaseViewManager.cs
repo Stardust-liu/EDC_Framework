@@ -18,9 +18,9 @@ public abstract class BaseViewManager : PanelManager, IBindEvent
     /// </summary>
     private void SetMargins()
     {
-        var UIManager = Hub.UI;
-        var horizontalMargin = Mathf.Lerp(margin,  0, UIManager.HorizontalMargin);
-        var verticalMargin = Mathf.Lerp(margin,  0, UIManager.VerticalMargin);
+        var uiModule = Hub.UI;
+        var horizontalMargin = Mathf.Lerp(margin,  0, uiModule.HorizontalMargin);
+        var verticalMargin = Mathf.Lerp(margin,  0, uiModule.VerticalMargin);
 
         var offsetMin = new Vector2(horizontalMargin, verticalMargin);
         var offsetMax = new Vector2(-horizontalMargin, -verticalMargin);

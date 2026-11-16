@@ -20,6 +20,12 @@ namespace XNodeEditor.Internal {
 		public NodeEditorWindow window;
 		public K target;
 		public SerializedObject serializedObject;
+
+		static NodeEditorBase() {
+			AssemblyReloadEvents.beforeAssemblyReload += DestroyAllEditors;
+			EditorApplication.quitting += DestroyAllEditors;
+			EditorApplication.playModeStateChanged += OnPlayModeStateChanged;
+		}
 #if ODIN_INSPECTOR
 		private PropertyTree _objectTree;
 		public PropertyTree objectTree {
@@ -60,13 +66,46 @@ namespace XNodeEditor.Internal {
 
         public static void DestroyEditor( K target )
         {
-            if ( target == null ) return;
+            // Destroyed Unity objects can still be keys in the editor cache.
+            if ( ReferenceEquals(target, null) ) return;
             T editor;
             if ( editors.TryGetValue( target, out editor ) )
             {
                 editors.Remove( target );
+                DisposeEditor(editor);
             }
         }
+
+		public static void DestroyEditors(NodeEditorWindow window) {
+			var targets = new List<K>();
+			foreach (var entry in editors) {
+				if (ReferenceEquals(entry.Value.window, window)) targets.Add(entry.Key);
+			}
+			foreach (K target in targets) DestroyEditor(target);
+		}
+
+		private static void DestroyAllEditors() {
+			foreach (T editor in editors.Values) DisposeEditor(editor);
+			editors.Clear();
+		}
+
+		private static void OnPlayModeStateChanged(PlayModeStateChange state) {
+			if (state == PlayModeStateChange.ExitingEditMode || state == PlayModeStateChange.ExitingPlayMode)
+				DestroyAllEditors();
+		}
+
+		private static void DisposeEditor(T editor) {
+#if ODIN_INSPECTOR
+			if (editor._objectTree != null) {
+				editor._objectTree.Dispose();
+				editor._objectTree = null;
+			}
+#endif
+			if (editor.serializedObject != null) {
+				editor.serializedObject.Dispose();
+				editor.serializedObject = null;
+			}
+		}
 
 		private static Type GetEditorType(Type type) {
 			if (type == null) return null;

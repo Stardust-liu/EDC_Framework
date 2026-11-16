@@ -9,26 +9,25 @@ public readonly struct GameStartInfo
     public GameStartEnvironment Environment { get; }
     public string TargetSceneName { get; }
     public bool IsShowLogo { get;}
+    public bool CheckForUpdatesOnStartup { get; }
     public bool HasTargetScene => !string.IsNullOrEmpty(TargetSceneName);
 
-    public static GameStartInfo CreateGameStartInfo(string targetSceneName, bool isShowLogo)
+    public GameStartInfo(string targetSceneName, bool isShowLogo, bool checkForUpdatesOnStartup)
     {
 #if UNITY_EDITOR
-    var environment = GameStartEnvironment.Editor;
+        Environment = GameStartEnvironment.Editor;
 #else
-    var environment = GameStartEnvironment.Player;
+        Environment = GameStartEnvironment.Player;
 #endif
+        IsShowLogo = isShowLogo;
+        CheckForUpdatesOnStartup = checkForUpdatesOnStartup;
         if (string.IsNullOrEmpty(targetSceneName))
         {
-            return new(environment, null, isShowLogo);
+            TargetSceneName = null;
         }
-        return new(environment, targetSceneName, isShowLogo);
-    }
-
-    private GameStartInfo(GameStartEnvironment environment, string targetSceneName, bool isShowLogo)
-    {
-        Environment = environment;
-        TargetSceneName = targetSceneName;
-        IsShowLogo = isShowLogo;
+        else
+        {
+            TargetSceneName = targetSceneName;
+        }
     }
 }

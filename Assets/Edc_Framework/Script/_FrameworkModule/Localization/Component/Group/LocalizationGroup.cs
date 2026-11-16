@@ -3,11 +3,6 @@ using System.Collections;
 using System.Collections.Generic;
 using Sirenix.OdinInspector;
 using UnityEngine;
-public enum LocalizationType{
-    Text,
-    Asset,
-    Size,
-}
 
 public interface IEditorChangeLange{
     void ChangeLanguage(SystemLanguage languageId);
@@ -20,7 +15,7 @@ public class LocalizationGroup : MonoBehaviour, IEditorChangeLange, IAutoBindEve
     private bool init;
     private void OnEnable()
     {
-        if (FrameworkManager.isInitFinish && init)
+        if (FrameworkManager.IsFrameworkReady && init)
         {
             RefreshContent();
         }

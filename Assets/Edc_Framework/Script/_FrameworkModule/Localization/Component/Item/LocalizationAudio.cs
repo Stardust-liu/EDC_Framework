@@ -4,7 +4,7 @@ using Sirenix.OdinInspector;
 public class LocalizationAudio : BaseLocalization
 {
     public AudioType audioType;
-    private static AudioManager audioManager = Hub.Audio;
+    private static AudioModule audioManager = Hub.Audio;
     private AudioClip audioClip;
 
     public override void RefreshContent()

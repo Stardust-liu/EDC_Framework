@@ -42,13 +42,18 @@ namespace Example
         /// 增加对象
         /// </summary>
         private void ClickAddObject(){
+            if (!TestPoolObj.IsReady)
+            {
+                LogManager.LogWarning("对象池尚未就绪，请先初始化并等待加载完成。");
+                return;
+            }
             if(!isBatchOperation){
-                TestPoolObj.GetItem().Forget();
+                TestPoolObj.GetItem();
             }
             else{
                 for (int i = 0; i < 5; i++)
                 {
-                    TestPoolObj.GetItem().Forget();         
+                    TestPoolObj.GetItem();
                 }
             }
         }

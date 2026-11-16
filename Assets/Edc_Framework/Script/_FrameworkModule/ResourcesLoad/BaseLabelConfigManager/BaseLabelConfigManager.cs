@@ -13,10 +13,16 @@ public class BaseLabelConfigManager : BaseIOCComponent
         resourceOwner = Hub.Resources.CreateOwner(GetType().Name);
     }
 
+    protected override UniTask PrepareAsync()
+    {
+        return LoadLabel();
+    }
+
+
     /// <summary>
     /// 加载Label
     /// </summary>
-    public async UniTask LoadLabel()
+    private async UniTask LoadLabel()
     {
         var labelNames = LabelNames;
         if (labelNames == null || labelNames.Count == 0)

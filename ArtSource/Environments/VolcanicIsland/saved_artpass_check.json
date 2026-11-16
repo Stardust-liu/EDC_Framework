@@ -1,0 +1,20 @@
+{
+  "native_reopened": true,
+  "closed_landforms": [
+    "MainIsland_BasaltMass",
+    "SeaArch_Basalt"
+  ],
+  "real_arch_tunnel_ray_check": true,
+  "metres_unit_scales": true,
+  "self_contained_materials": true,
+  "main_peak_normalized_camera": [
+    0.6597175598144531,
+    0.9598860740661621,
+    2933.763427734375
+  ],
+  "arch_opening_normalized_camera": [
+    0.2840195298194885,
+    0.20203208923339844,
+    1169.5491943359375
+  ]
+}

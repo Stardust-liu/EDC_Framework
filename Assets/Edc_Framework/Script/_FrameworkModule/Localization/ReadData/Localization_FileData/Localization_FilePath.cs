@@ -77,7 +77,10 @@ public class Localization_FileData : ParsCsv<Localization_FileData>
     /// </summary>
     public void Release(TextAsset textAsset, SystemLanguage systemLanguage)
     {
-        Release(GetLocalizationFileData(textAsset, systemLanguage));
+        if (TryGetLocalizationFileData(textAsset, systemLanguage, out var data))
+        {
+            Release(data);
+        }
     }
 
     /// <summary>
@@ -101,7 +104,7 @@ public class Localization_FileData : ParsCsv<Localization_FileData>
     /// </summary>
     public T GetAsset<T>(string resourcePath) where T : UnityEngine.Object
     {
-        return resourceOwner.GetAsset<T>(resourcePath);
+        return resourceOwner?.GetAsset<T>(resourcePath);
     }
 
     /// <summary>
@@ -110,6 +113,15 @@ public class Localization_FileData : ParsCsv<Localization_FileData>
     public List<Localization_FileDataVO> GetLocalizationFileData(TextAsset textAsset, SystemLanguage systemLanguage)
     {
         return localizationInfo[textAsset.name][systemLanguage];
+    }
+
+    public bool TryGetLocalizationFileData(TextAsset textAsset, SystemLanguage systemLanguage,
+        out List<Localization_FileDataVO> data)
+    {
+        data = null;
+        return textAsset != null && localizationInfo != null &&
+            localizationInfo.TryGetValue(textAsset.name, out var languages) &&
+            languages.TryGetValue(systemLanguage, out data);
     }
 
     /// <summary>

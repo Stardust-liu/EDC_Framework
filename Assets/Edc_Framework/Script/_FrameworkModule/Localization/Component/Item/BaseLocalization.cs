@@ -6,8 +6,8 @@ public abstract class BaseLocalization : MonoBehaviour
 {
     [SerializeField]
     protected string id;
-    private static LocalizationManager localization;
-    protected static LocalizationManager Localization{
+    private static LocalizationModule localization;
+    protected static LocalizationModule Localization{
         get{
             localization ??= Hub.Localization;
             return localization;

@@ -1,0 +1,24 @@
+{
+    "name": "HotUpdate_Game",
+    "rootNamespace": "",
+    "references": [
+        "EdcFramework.Runtime",
+        "UniTask",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro",
+        "Unity.Timeline",
+        "Timeline.Samples.Video",
+        "XNode",
+        "DOTween.Modules",
+        "Sirenix.OdinInspector.CompatibilityLayer"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -36,6 +36,10 @@ GraphicsSettings:
   - {fileID: 15106, guid: 0000000000000000f000000000000000, type: 0}
   - {fileID: 10753, guid: 0000000000000000f000000000000000, type: 0}
   - {fileID: 10770, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 4800000, guid: c7880e2045fd4727889a2ef5ac821bd0, type: 3}
+  - {fileID: 4800000, guid: e2bc8fb919794ee386759c499a27e3bf, type: 3}
+  - {fileID: 4800000, guid: 34e3f55d5be242e6a4bd25cf693919d4, type: 3}
+  - {fileID: 4800000, guid: e01540a88df444b1a104f2d27e6fae89, type: 3}
   m_PreloadedShaders: []
   m_PreloadShadersBatchTimeLimit: -1
   m_SpritesDefaultMaterial: {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}

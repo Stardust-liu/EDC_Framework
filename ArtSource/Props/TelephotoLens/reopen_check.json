@@ -1,0 +1,45 @@
+{
+  "reopened_saved_file": true,
+  "direct_control_without_preview_action": true,
+  "fixed_focus_ring_and_front_collar_verified": true,
+  "extension_occurs_only_at_front_white_inner_barrel": true,
+  "packed_texture": true,
+  "mesh_count": 6,
+  "samples": [
+    {
+      "zoom": 0.0,
+      "focal_length_mm": 70.0,
+      "front_extension_mm": 0.0
+    },
+    {
+      "zoom": 0.15,
+      "focal_length_mm": 89.5,
+      "front_extension_mm": 8.249999955296516
+    },
+    {
+      "zoom": 0.37,
+      "focal_length_mm": 118.0999984741211,
+      "front_extension_mm": 20.349999889731407
+    },
+    {
+      "zoom": 0.74,
+      "focal_length_mm": 166.1999969482422,
+      "front_extension_mm": 40.699999779462814
+    },
+    {
+      "zoom": 1.0,
+      "focal_length_mm": 200.0,
+      "front_extension_mm": 54.999999701976776
+    },
+    {
+      "zoom": 0.37,
+      "focal_length_mm": 118.0999984741211,
+      "front_extension_mm": 20.349999889731407
+    },
+    {
+      "zoom": 0.0,
+      "focal_length_mm": 70.0,
+      "front_extension_mm": 0.0
+    }
+  ]
+}

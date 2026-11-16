@@ -38,9 +38,9 @@ public class Localization_AssetInfoCfg : BaseLocalizationInfoCfg<Localization_As
         localizationInfo.Remove(key);
     }
 
-    public override void CleanLocalizationData()
+    public override void ClearLocalizationData()
     {
-        base.CleanLocalizationData();
+        base.ClearLocalizationData();
         localizationInfo?.Clear();
         addressableInfo?.Clear();
         resourceOwner?.ReleaseAll();

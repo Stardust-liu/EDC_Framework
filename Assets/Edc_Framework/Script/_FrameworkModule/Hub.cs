@@ -4,60 +4,61 @@ using UnityEngine;
 public class Hub : IOCContainer<Hub>
 {    
     public static IResourceOwnerFactory Resources{get{return resources;}}
-    public static FrameworkConfigManager FrameworkConfig{get{return frameworkConfig;}}
-    public static ArchiveManager Archive{get{return archive;}}
+    public static FrameworkConfigModule FrameworkConfig{get{return frameworkConfig;}}
+    public static ArchiveModule Archive{get{return archive;}}
     public static CoroutineRunner Coroutine{get{return coroutine;}}
-    public static GameSceneManager Scene{get{return scene;}}
-    public static InputManager Input{get{return input;}}
-    public static AudioManager Audio{get{return audio;}}
-    public static UpdateManager Update{get{return update;}}
-    public static AchievementManager Achievement{get{return achievement;}}
-    public static RedDotTreeManager RedDotTree{get{return redDotTree;}}
-    public static LocalizationManager Localization{get{return localization;}}
-    public static InteractionManager Interaction{get{return interaction;}}
+    public static GameSceneModule Scene{get{return scene;}}
+    public static InputModule Input{get{return input;}}
+    public static AudioModule Audio{get{return audio;}}
+    public static UpdateModule Update{get{return update;}}
+    public static AchievementModule Achievement{get{return achievement;}}
+    public static RedDotTreeModule RedDotTree{get{return redDotTree;}}
+    public static LocalizationModule Localization{get{return localization;}}
+    public static InteractionModule Interaction{get{return interaction;}}
     
 #region UI相关
-    public static UIManager UI {get{return ui;}}
-    public static ViewManager View{get{return view;}}
-    public static PersistentViewManager PersistentView{get{return persistentView;}}
-    public static WindowManager Window{get{return window;}}
-    public static LoadingManager Loading{get{return loading;}}
-    public static ScreenTransitionManager ScreenTransition{get{return screenTransition;}}
-    public static NotificationManager Notification{get{return notification;}}
-    public static CGManager CG{get{return cg;}}
+    public static UIModule UI {get{return ui;}}
+    public static ViewModule View{get{return view;}}
+    public static PersistentViewModule PersistentView{get{return persistentView;}}
+    public static WindowModule Window{get{return window;}}
+    public static LoadingModule Loading{get{return loading;}}
+    public static ScreenTransitionModule ScreenTransition{get{return screenTransition;}}
+    public static NotificationModule Notification{get{return notification;}}
+    public static CGModule CG{get{return cg;}}
 #endregion
 #region 第三方平台相关
-    public static PlatformAchievementManager PlatformAchievement{get{return platformAchievement;}}
+    public static PlatformAchievementModule PlatformAchievement{get{return platformAchievement;}}
 
 #endregion
     private static ResourcesModule resources;
-    private static FrameworkConfigManager frameworkConfig;
-    private static ArchiveManager archive;
+    private static FrameworkConfigModule frameworkConfig;
+    private static ArchiveModule archive;
     private static CoroutineRunner coroutine;
-    private static GameSceneManager scene;
-    private static InputManager input;
-    private static AudioManager audio;
-    private static UpdateManager update;
-    private static AchievementManager achievement;
-    private static RedDotTreeManager redDotTree;
-    private static LocalizationManager localization;
-    private static InteractionManager interaction;
+    private static GameSceneModule scene;
+    private static InputModule input;
+    private static AudioModule audio;
+    private static UpdateModule update;
+    private static AchievementModule achievement;
+    private static RedDotTreeModule redDotTree;
+    private static LocalizationModule localization;
+    private static InteractionModule interaction;
 
-    private static UIManager ui;
-    private static ViewManager view;
-    private static PersistentViewManager persistentView;
-    private static WindowManager window;
-    private static LoadingManager loading;
-    private static ScreenTransitionManager screenTransition;
-    private static NotificationManager notification;
-    private static CGManager cg;
+    private static UIModule ui;
+    private static ViewModule view;
+    private static PersistentViewModule persistentView;
+    private static WindowModule window;
+    private static LoadingModule loading;
+    private static ScreenTransitionModule screenTransition;
+    private static NotificationModule notification;
+    private static CGModule cg;
 
-    private static PlatformAchievementManager platformAchievement;
+    private static PlatformAchievementModule platformAchievement;
 
-    protected override async UniTask InitContainer(FrameworkManager framework)
+    protected override void InitContainer(FrameworkManager framework)
     {
         ((IContainer)this).Register(out resources);
-        await ((IContainer)this).Register(out frameworkConfig).LoadLabel();
+        ((IContainer)this).Register(out frameworkConfig);
+        
         ((IContainer)this).Register(out archive);
 
         ((IContainer)this).Register(framework.coroutineRunner, out coroutine);

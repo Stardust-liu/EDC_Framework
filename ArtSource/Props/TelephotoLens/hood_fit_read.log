@@ -1,0 +1,7 @@
+LENS_FIT_DATA [{"name": "Lens_ROOT", "parent": null, "location": [0.0, 0.0, 0.0], "rotation": [0.0, 0.0, 0.0], "bounds_mm": [[0.0, 0.0], [0.0, 0.0], [0.0, 0.0]], "vertices": null}, {"name": "Lens_FrontRim", "parent": "FrontBarrel_SLIDE", "location": [0.0, 0.0, 0.0], "rotation": [0.0, 0.0, 0.0], "bounds_mm": [[-38.19999843835831, 38.19999843835831], [-38.19999843835831, 38.19999843835831], [115.50000309944153, 119.00000274181366]], "vertices": 224}, {"name": "Lens_FrontHousing", "parent": "Lens_ROOT", "location": [0.0, 0.0, 0.0], "rotation": [0.0, 0.0, 0.0], "bounds_mm": [[-41.749998927116394, 41.749998927116394], [-41.749998927116394, 41.749998927116394], [79.80000227689743, 115.50000309944153]], "vertices": 1152}, {"name": "FrontBarrel_SLIDE", "parent": "Lens_ROOT", "location": [0.0, 0.0, 0.0], "rotation": [0.0, 0.0, 0.0], "bounds_mm": [[0.0, 0.0], [0.0, 0.0], [0.0, 0.0]], "vertices": null}]
+SCENE CYCLES 1.0 STUDIO_Camera
+Blender 2.92.0 (hash 02948a2cab44 built 2021-02-25 09:31:14)
+Read prefs: C:\Users\StarDust\AppData\Roaming\Blender Foundation\Blender\2.92\config\userpref.blend
+Read blend: E:\GitHub\EDC_Framework\ArtSource\Props\TelephotoLens\ZoomLens_LowPoly_v3.blend
+
+Blender quit

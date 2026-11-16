@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: AVG_Demo
+  m_EditorClassIdentifier: 
+  m_GroupName: AVG_Demo
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 3831977b7f0a2964d93cbc0537c09128
+  m_SerializeEntries:
+  - m_GUID: f902f73602a1d2647a3f0fb21afa5443
+    m_Address: ComicsView
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 93993fd013a33a34fa916672c8ed90eb
+    m_Address: LogoView
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1ecd5592e1e180946b26bd72f14b0645
+    m_Address: ComicsBGM
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6b413eacc20512040bc4dba23501543e
+    m_Address: ComicsSetting
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 33e0f9a7c0eb0ae4287b484a068f3c4b
+    m_Address: CGView
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f0204e35d61b48e41a9c532797b5555b
+    m_Address: StoryFlowSetting
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b4a2edb30271a3b4092356260fffefad
+    m_Address: CGSetting
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9b6c1112686986d488446aba56a3a0e2
+    m_Address: CinematicOverlayView
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1a8bb91270b106543a2945b80c56c9b7
+    m_Address: ConfirmWindow_Avg
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4c44a54eb70aa6f449dd2015b792e009
+    m_Address: LineupSelectView
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 48c32062160565646bb1310b11a9c6d1
+    m_Address: Play_UI_Gen_Click
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ece3078fa00629545a0ad6fc7e74dc46
+    m_Address: Play_UI_Gen_MenuWindow_Open
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c24fc67672d0a274aa5b94eafe38adb2
+    m_Address: LineupSelection_Similar_Loop
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b757c498ad3348740bcb4dccc2a4e6b1
+    m_Address: Play_UI_Gen_Confirm
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4c27e2b2b6dc412408054b7302f93d70
+    m_Address: Play_UI_Gen_OpenPopup2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 812c912afdf9b1245b0e44aad237d83c, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 641004d70a56a24458027b463e8f874f, type: 2}
+    - {fileID: 11400000, guid: f13872ffd5865e9478a32fe8cd22638f, type: 2}

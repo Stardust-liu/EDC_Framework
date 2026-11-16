@@ -4,6 +4,11 @@ using JetBrains.Annotations;
 using UnityEngine;
 
 /// <summary>
+/// logo动画播放完成
+/// </summary>
+public struct LogoPlaybackCompleted{}
+
+/// <summary>
 /// 开始加载场景
 /// </summary>
 public class LoadSceneBegin{
@@ -26,21 +31,29 @@ public class LoadSceneEnd{
 /// <summary>
 /// 更新UI边距
 /// </summary>
-public class UpdateMargins
-{
-
-}
+public struct UpdateMargins{}
 
 /// <summary>
-/// 准备改变语言
+/// 准备切换语言：旧语言数据已全局清空，但模块的当前语言尚未更新。
 /// </summary>
+/// <remarks>
+/// 监听者应使用 tagetLanguageId 加载新语言数据，不要通过查询当前语言来确定加载目标。
+/// 此事件仅通知开始切换，不表示新语言的数据已经加载完成。
+/// </remarks>
 public class ReadyChangeLanguage
 {
-    public SystemLanguage currentLanguage;
+    /// <summary>
+    /// 切换前使用的旧语言，用于释放旧语言的数据表
+    /// </summary>
+    public SystemLanguage lastLanguage;
+
+    /// <summary>
+    /// 本次要切换到的目标语言，用于加载新语言的数据
+    /// </summary>
     public SystemLanguage tagetLanguageId;
     public ReadyChangeLanguage(SystemLanguage _currentLanguage, SystemLanguage _tagetLanguageId)
     {
-        currentLanguage = _currentLanguage;
+        lastLanguage = _currentLanguage;
         tagetLanguageId = _tagetLanguageId;
     }
 }

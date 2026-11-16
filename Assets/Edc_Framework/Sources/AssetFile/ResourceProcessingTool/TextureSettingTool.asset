@@ -85,13 +85,13 @@ MonoBehaviour:
       RGB_Main: 45
       RGBA_Alt: 50
       RGB_Alt: 50
-  highQualityPath: []
-  middleQualityPath: []
-  lowQualityPath:
+  highQualityPath:
   - isOn: 1
     isForcedSettingSize: 0
     path: Assets/Game
     textureSize: 1024
     SizeReduceGrade: 0
+  middleQualityPath: []
+  lowQualityPath: []
   whitelist: []
   settingFailList: []

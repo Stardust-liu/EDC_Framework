@@ -1,10 +1,12 @@
 using System.Collections;
 using System.Collections.Generic;
 using ArchiveData;
+using Cysharp.Threading.Tasks;
 using UnityEngine;
 public interface IIOCComponent 
 {
     void Init();
+    UniTask PrepareAsync();
     void Ready();
     void Uninstall();
 }
@@ -37,6 +39,10 @@ public abstract class BaseIOCComponent : IIOCComponent
     void IIOCComponent.Init(){
         Init();
     }
+    async UniTask IIOCComponent.PrepareAsync()
+    {
+        await PrepareAsync();
+    }
     void IIOCComponent.Ready()
     {
         Ready();
@@ -45,6 +51,7 @@ public abstract class BaseIOCComponent : IIOCComponent
         Uninstall();
     }
     protected virtual void Init(){}
+    protected virtual UniTask PrepareAsync(){return UniTask.CompletedTask;}
     protected virtual void Ready() {}
     protected virtual void Uninstall(){}
 }
@@ -72,6 +79,10 @@ public class BaseMonoIOCComponent : MonoBehaviour, IIOCComponent
     void IIOCComponent.Init(){
         Init();
     }
+    async UniTask IIOCComponent.PrepareAsync()
+    {
+        await PrepareAsync();
+    }
     void IIOCComponent.Ready()
     {
         Ready();
@@ -80,6 +91,7 @@ public class BaseMonoIOCComponent : MonoBehaviour, IIOCComponent
         Uninstall();
     }
     protected virtual void Init(){}
+    protected virtual UniTask PrepareAsync(){return UniTask.CompletedTask;}
     protected virtual void Ready() {}
     protected virtual void Uninstall(){}
 }

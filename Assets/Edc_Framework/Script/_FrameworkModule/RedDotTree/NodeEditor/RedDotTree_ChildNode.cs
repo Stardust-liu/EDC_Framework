@@ -4,11 +4,9 @@ using Sirenix.OdinInspector;
 using UnityEngine;
 
 [NodeTint(0.25f, 0.25f, 0.4f)]
-[CreateNodeMenu("RedDotTree/ChildNode")]
+[CreateNodeMenu("EDC Framework/RedDotTree/子节点")]
 public class RedDotTree_ChildNode : RedDotTree_BranchNode
 {
-    public override bool IshavelastNode{ get {return true;}}
-
     public override string GetNodeTitle()
     {
         return "子节点";

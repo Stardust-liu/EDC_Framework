@@ -1,0 +1,159 @@
+{
+  "source_assembly": "LensHood_WithLens.blend",
+  "source_sha256": "2feaf3e267d3726d1e2132368f13a9a61068c78eeff0448083f38676be18fce8",
+  "native_only": true,
+  "camera_axes": "+Y forward, +Z up",
+  "unit_scale": 1,
+  "triangles": 10016,
+  "meshes": [
+    {
+      "name": "Camera_Body",
+      "triangles": 1380,
+      "uv": true,
+      "closed_surface": true
+    },
+    {
+      "name": "Camera_Viewfinder",
+      "triangles": 376,
+      "uv": true,
+      "closed_surface": true
+    },
+    {
+      "name": "Camera_LensMount",
+      "triangles": 1100,
+      "uv": true,
+      "closed_surface": true
+    },
+    {
+      "name": "Camera_Sensor",
+      "triangles": 472,
+      "uv": true,
+      "closed_surface": true
+    },
+    {
+      "name": "Camera_ModeDial",
+      "triangles": 928,
+      "uv": true,
+      "closed_surface": true
+    },
+    {
+      "name": "Camera_CommandDial",
+      "triangles": 480,
+      "uv": true,
+      "closed_surface": true
+    },
+    {
+      "name": "Camera_ShutterSeat",
+      "triangles": 320,
+      "uv": true,
+      "closed_surface": true
+    },
+    {
+      "name": "Camera_ShutterButton",
+      "triangles": 320,
+      "uv": true,
+      "closed_surface": true
+    },
+    {
+      "name": "Camera_RecordButton",
+      "triangles": 200,
+      "uv": true,
+      "closed_surface": true
+    },
+    {
+      "name": "Camera_PowerLever",
+      "triangles": 364,
+      "uv": true,
+      "closed_surface": true
+    },
+    {
+      "name": "Camera_BackWheel",
+      "triangles": 672,
+      "uv": true,
+      "closed_surface": true
+    },
+    {
+      "name": "Camera_LensRelease",
+      "triangles": 108,
+      "uv": true,
+      "closed_surface": true
+    },
+    {
+      "name": "Camera_FixedDetails",
+      "triangles": 1668,
+      "uv": true,
+      "closed_surface": true
+    },
+    {
+      "name": "Camera_ScreenHinge",
+      "triangles": 172,
+      "uv": true,
+      "closed_surface": true
+    },
+    {
+      "name": "Camera_ScreenFrame",
+      "triangles": 152,
+      "uv": true,
+      "closed_surface": true
+    },
+    {
+      "name": "Camera_Display",
+      "triangles": 108,
+      "uv": true,
+      "closed_surface": true
+    },
+    {
+      "name": "Camera_BodyCap",
+      "triangles": 1196,
+      "uv": true,
+      "closed_surface": true
+    }
+  ],
+  "screen_samples": [
+    {
+      "open": 0,
+      "flip": 0,
+      "frame_body_intersections": 0
+    },
+    {
+      "open": 0.37,
+      "flip": 0,
+      "frame_body_intersections": 0
+    },
+    {
+      "open": 1,
+      "flip": 0,
+      "frame_body_intersections": 0
+    },
+    {
+      "open": 1,
+      "flip": 0.5,
+      "frame_body_intersections": 0
+    },
+    {
+      "open": 1,
+      "flip": 1,
+      "frame_body_intersections": 0
+    },
+    {
+      "open": 0,
+      "flip": 1,
+      "frame_body_intersections": 0
+    }
+  ],
+  "assembly_samples": [
+    {
+      "zoom": 0,
+      "body_lens_hood_surface_intersections": 0
+    },
+    {
+      "zoom": 0.37,
+      "body_lens_hood_surface_intersections": 0
+    },
+    {
+      "zoom": 1,
+      "body_lens_hood_surface_intersections": 0
+    }
+  ],
+  "source_unchanged": true
+}

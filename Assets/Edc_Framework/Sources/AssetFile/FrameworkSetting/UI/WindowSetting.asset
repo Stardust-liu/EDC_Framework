@@ -26,3 +26,7 @@ MonoBehaviour:
     info:
       prefab: ConfirmWindow
       isHideFinishDestroy: 1
+  - name: ConfirmWindow_Avg
+    info:
+      prefab: ConfirmWindow_Avg
+      isHideFinishDestroy: 0

@@ -1,0 +1,7 @@
+SAVED_HOOD_OK {"standalone_root_independent": true, "combined_saved_drivers_valid": true, "user_edited_front_rim_preserved": true, "source_lens_unchanged": true, "samples": [{"reversed": false, "mount": 1, "zoom": 0, "drivers_work": true}, {"reversed": false, "mount": 0.37, "zoom": 0.37, "drivers_work": true}, {"reversed": true, "mount": 1, "zoom": 1, "drivers_work": true}, {"reversed": false, "mount": 1, "zoom": 0, "drivers_work": true}]}
+Blender 2.92.0 (hash 02948a2cab44 built 2021-02-25 09:31:14)
+Read blend: E:\GitHub\EDC_Framework\ArtSource\Props\TelephotoLens\ZoomLens_LowPoly_v3.blend
+Read blend: E:\GitHub\EDC_Framework\ArtSource\Props\LensHood\LensHood_LowPoly.blend
+Read blend: E:\GitHub\EDC_Framework\ArtSource\Props\LensHood\LensHood_WithLens.blend
+
+Blender quit

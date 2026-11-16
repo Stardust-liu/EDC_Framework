@@ -21,14 +21,27 @@ MonoBehaviour:
     m_Address: SFX
     m_ReadOnly: 0
     m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 51194c5220766004da015e5dadd8cba6
     m_Address: VO
     m_ReadOnly: 0
     m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 108fc0ae76976f6499308f2b8fe7ea00
     m_Address: TestPoolObj
     m_ReadOnly: 0
     m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6ebde3899c88b6043bb415c5bdf4ce9d
+    m_Address: ComicsPanelItem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ed7de50ecff8a9a43b39cc8fd372b101
+    m_Address: ComicsDialogueItem
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: 812c912afdf9b1245b0e44aad237d83c, type: 2}
   m_SchemaSet:

@@ -26,10 +26,6 @@ MonoBehaviour:
     info:
       prefab: TestView
       isHideFinishDestroy: 0
-  - name: MenuView
-    info:
-      prefab: MenuView
-      isHideFinishDestroy: 0
   - name: SettingView
     info:
       prefab: SettingView
@@ -37,4 +33,28 @@ MonoBehaviour:
   - name: FreeMissionView
     info:
       prefab: FreeMissionView
+      isHideFinishDestroy: 0
+  - name: LogoView
+    info:
+      prefab: LogoView
+      isHideFinishDestroy: 0
+  - name: MenuView
+    info:
+      prefab: MenuView
+      isHideFinishDestroy: 0
+  - name: DialogueView
+    info:
+      prefab: DialogueView
+      isHideFinishDestroy: 0
+  - name: ComicsView
+    info:
+      prefab: ComicsView
+      isHideFinishDestroy: 0
+  - name: CGView
+    info:
+      prefab: CGView
+      isHideFinishDestroy: 0
+  - name: LineupSelectView
+    info:
+      prefab: LineupSelectView
       isHideFinishDestroy: 0

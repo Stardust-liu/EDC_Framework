@@ -16,12 +16,7 @@ MonoBehaviour:
   m_Data:
     m_SerializedData: []
   m_GUID: 642eabd9c2ab7dc4ebfd487bd3745625
-  m_SerializeEntries:
-  - m_GUID: 4a00f9636ecbb56498fcddf6c32274a9
-    m_Address: LevelDesc
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - GameConfig
+  m_SerializeEntries: []
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: 812c912afdf9b1245b0e44aad237d83c, type: 2}
   m_SchemaSet:

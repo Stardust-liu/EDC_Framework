@@ -22,6 +22,7 @@ MonoBehaviour:
     PrefabModifications: []
     SerializationNodes: []
   logDisplay: -1
-  isSaveDisabled: 0
   archiveSlotCount: 1
+  isSaveDisabled: 0
   isShowLogo: 0
+  checkForUpdatesOnStartup: 0

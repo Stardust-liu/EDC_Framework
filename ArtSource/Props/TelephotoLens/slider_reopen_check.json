@@ -1,0 +1,37 @@
+{
+  "native_file": "ZoomLens_LowPoly_v3.blend",
+  "reopened": true,
+  "original_zoom_action_retained": true,
+  "zoom_independent": true,
+  "front_extension_preserved": true,
+  "switches": [
+    {
+      "paddle": "Lens_Switch_Upper",
+      "independent": true,
+      "continuous_and_clamped": true,
+      "travel_mm": 6
+    },
+    {
+      "paddle": "Lens_Switch_Middle",
+      "independent": true,
+      "continuous_and_clamped": true,
+      "travel_mm": 6
+    },
+    {
+      "paddle": "Lens_Switch_Lower",
+      "independent": true,
+      "continuous_and_clamped": true,
+      "travel_mm": 6
+    }
+  ],
+  "preview": {
+    "file": "Switches_Preview_v3.mp4",
+    "size": [
+      544,
+      640
+    ],
+    "frames": 61,
+    "fps": 15,
+    "extracted_frame": 29
+  }
+}

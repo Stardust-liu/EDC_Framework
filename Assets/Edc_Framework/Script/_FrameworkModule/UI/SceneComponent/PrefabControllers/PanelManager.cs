@@ -12,9 +12,18 @@ public abstract class PanelManager : BaseMonoIOCComponent
     private readonly HashSet<Type> creatingPanelTypes = new();
 
     /// <summary>
+    /// 面板是否打开
+    /// </summary>
+    /// <returns></returns>
+    public bool IsOpen<T>()where T : IBaseUIControl
+    {
+        return createPanelContainer.TryGetValue(typeof(T), out var panel) && panel.IsShow;    
+    }
+
+    /// <summary>
     /// 获取面板
     /// </summary>
-    protected T GetPanel<T>()where T : IBaseUIControl
+    public T GetPanel<T>()where T : IBaseUIControl
     {
         return (T)createPanelContainer[typeof(T)];
     }
@@ -83,6 +92,10 @@ public abstract class PanelManager : BaseMonoIOCComponent
                 throw new Exception($"面板 {type.Name} 缺少 ResourceKeyAttribute");
             }
             var panelInfo = GetPanelInfo(pathInfo.Key);
+            if (panelInfo == null)
+            {
+                throw new Exception($"面板 {type.Name} 找不到 ResourceKey 为 {pathInfo.Key} 的 UI 配置");
+            }
             var control = Activator.CreateInstance(type) as T;
             if (control == null)
             {

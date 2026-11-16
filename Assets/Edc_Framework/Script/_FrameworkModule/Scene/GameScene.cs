@@ -9,7 +9,7 @@ public class GameScene : MonoBehaviour
 #if UNITY_EDITOR
     private void Awake()
     {
-        if (!FrameworkManager.isInitFinish)
+        if (!FrameworkManager.IsFrameworkReady)
         {
             FrameworkManager.SetInitFinishLoadScene(SceneManager.GetActiveScene().name);
             SceneManager.LoadScene("MainScene");

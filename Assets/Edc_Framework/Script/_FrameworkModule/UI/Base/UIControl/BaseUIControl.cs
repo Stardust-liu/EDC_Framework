@@ -6,7 +6,7 @@ using Cysharp.Threading.Tasks;
 using Unity.VisualScripting;
 using UnityEngine;
 
-public class BaseUIControl<T> : BaseUIControl
+public abstract class BaseUIControl<T> : BaseUIControl
 where T : IBaseUI
 {
     public T panel;
@@ -23,15 +23,13 @@ where T : IBaseUI
         await ((IBaseUI)panel).Init(IsShowFinishValid, IsHideFinishValid);
     }
 
-    protected override void StartShow()
+    protected override void OpenPanel()
     {
-        base.StartShow();
         ((IBaseUI)panel).Open(ShowFinish);
     }
 
-    protected override void StartHide()
+    protected override void ClosePanel()
     {
-        base.StartHide();
         ((IBaseUI)panel).Close(HideFinish);
     }
 
@@ -94,18 +92,23 @@ public abstract class BaseUIControl : IBaseUIControl
     void IBaseUIControl.Open()
     {
         StartShow();
+        OpenPanel();
     }
 
     void IBaseUIControl.Close(Action _hideFinishCallBack)
     {
         hideFinishCallBack = _hideFinishCallBack;
         StartHide();
+        ClosePanel();
     }
 
     void IBaseUIControl.DestroyPanel()
     {
         DestroyPanel();
     }
+
+    protected abstract void OpenPanel();
+    protected abstract void ClosePanel();
 
     protected virtual void StartShow()
     {

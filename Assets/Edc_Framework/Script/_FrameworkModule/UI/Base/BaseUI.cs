@@ -4,9 +4,8 @@ using UnityEngine;
 
 public abstract class BaseUI : MonoBehaviour, IBaseUI, ISendCommand, ISendQuery, IBindEvent
 {
-    [SerializeField]
+
     private BaseUITransition uiTransition;
-    public LocalizationFileGroup localizationFileGroup;
     private Action showFinishCallBack_Anim;
     private Action hideFinishCallBack_Anim;
     private Func<bool> isShowFinishValid;
@@ -14,15 +13,15 @@ public abstract class BaseUI : MonoBehaviour, IBaseUI, ISendCommand, ISendQuery,
     private bool isShowFinished;
     private bool isHideFinished;
 
+    public event Action ShowStarted;
+    public event Action HideStarted;
+
     async UniTask IBaseUI.Init(Func<bool> _isShowFinishValid, Func<bool> _isHideFinishValid)
     {
         isShowFinishValid = _isShowFinishValid;
         isHideFinishValid = _isHideFinishValid;
+        await PrepareLocalizationAsync();
         CacheTransition();
-        if(localizationFileGroup != null)
-        {
-            await localizationFileGroup.LoadInfo();
-        }
         Init();
     }
 
@@ -32,6 +31,7 @@ public abstract class BaseUI : MonoBehaviour, IBaseUI, ISendCommand, ISendQuery,
         isShowFinished = false;
         isHideFinished = false;
         StartShow();
+        PlayShowAnimation();
     }
     void IBaseUI.Close(Action _hideFinishCallBack)
     {
@@ -39,6 +39,7 @@ public abstract class BaseUI : MonoBehaviour, IBaseUI, ISendCommand, ISendQuery,
         isShowFinished = false;
         isHideFinished = false;
         StartHide();
+        PlayHideAnimation();
     }
 
     void IBaseUI.DestroyPanel()
@@ -53,7 +54,7 @@ public abstract class BaseUI : MonoBehaviour, IBaseUI, ISendCommand, ISendQuery,
 
 
     /// <summary>
-    /// 初始化
+    /// 初始化(创建UI物体后调用一次)
     /// </summary>
     protected virtual void Init() { }
 
@@ -63,7 +64,7 @@ public abstract class BaseUI : MonoBehaviour, IBaseUI, ISendCommand, ISendQuery,
     protected virtual void StartShow()
     {
         MoveToShowParent();
-        PlayShowAnimation();
+        ShowStarted?.Invoke();
     }
 
     /// <summary>
@@ -71,7 +72,7 @@ public abstract class BaseUI : MonoBehaviour, IBaseUI, ISendCommand, ISendQuery,
     /// </summary>
     protected virtual void StartHide()
     {
-        PlayHideAnimation();
+        HideStarted?.Invoke();
     }
 
     /// <summary>
@@ -87,17 +88,15 @@ public abstract class BaseUI : MonoBehaviour, IBaseUI, ISendCommand, ISendQuery,
         {
             isShowFinished = true;
             OnShowFinish();
+            showFinishCallBack_Anim?.Invoke();
+            showFinishCallBack_Anim = null;
         }
     }
 
     /// <summary>
     /// 打开完成
     /// </summary>
-    protected virtual void OnShowFinish()
-    {
-        showFinishCallBack_Anim?.Invoke();
-        showFinishCallBack_Anim = null;
-    }
+    protected virtual void OnShowFinish(){}
 
     /// <summary>
     /// 隐藏完成
@@ -112,17 +111,15 @@ public abstract class BaseUI : MonoBehaviour, IBaseUI, ISendCommand, ISendQuery,
         {
             isHideFinished = true;
             OnHideFinish();
+            hideFinishCallBack_Anim?.Invoke();
+            hideFinishCallBack_Anim = null;
         }
     }
 
     /// <summary>
     /// 隐藏完成
     /// </summary>
-    protected virtual void OnHideFinish()
-    {
-        hideFinishCallBack_Anim?.Invoke();
-        hideFinishCallBack_Anim = null;
-    }
+    protected virtual void OnHideFinish(){}
 
     /// <summary>
     /// 移动到指定父物体
@@ -192,6 +189,13 @@ public abstract class BaseUI : MonoBehaviour, IBaseUI, ISendCommand, ISendQuery,
         {
             TryGetComponent(out uiTransition);
         }
+    }
+
+    private UniTask PrepareLocalizationAsync()
+    {
+        return TryGetComponent<LocalizationFileGroup>(out var localizationFiles)
+            ? localizationFiles.EnsureLoadedAsync()
+            : UniTask.CompletedTask;
     }
 
 #if UNITY_EDITOR

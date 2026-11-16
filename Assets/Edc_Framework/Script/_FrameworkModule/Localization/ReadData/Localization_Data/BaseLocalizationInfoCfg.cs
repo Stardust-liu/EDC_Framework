@@ -30,6 +30,10 @@ public abstract class BaseLocalizationInfoCfg<T> : ParsCsv<T>  where T: class, n
     }
 
     public void RemoveLocalizationAsset(TextAsset csv){
+        if (csv == null)
+        {
+            return;
+        }
         var name = csv.name;
         if (fileKeyInfo.TryGetValue(name, out var value))
         {
@@ -41,7 +45,7 @@ public abstract class BaseLocalizationInfoCfg<T> : ParsCsv<T>  where T: class, n
         }
     }
 
-    public virtual void CleanLocalizationData()
+    public virtual void ClearLocalizationData()
     {
         fileKeyInfo.Clear();
     }

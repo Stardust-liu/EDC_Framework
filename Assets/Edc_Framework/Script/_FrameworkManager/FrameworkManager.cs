@@ -5,8 +5,6 @@ using UnityEngine;
 
 public class FrameworkManager : MonoBehaviour
 {
-    public static bool isInitFinish;
-
     [SerializeField]
     [LabelText("主摄像机")]
     private Camera mainCamera;
@@ -16,82 +14,75 @@ public class FrameworkManager : MonoBehaviour
     private Camera uiCamera;
 
     [Title("交互管理")]
-    public InteractionManager interactionController;
-
+    public InteractionModule interactionController;
 
     [Title("UI模块组件")]
-    public UIManager uiController;
-    public ViewManager viewController;
-    public PersistentViewManager persistentViewController;
-    public WindowManager windowController;
-    public LoadingManager loadingController;
-    public ScreenTransitionManager screenTransitionController;
-    public NotificationManager notificationController;
+    public UIModule uiController;
+    public ViewModule viewController;
+    public PersistentViewModule persistentViewController;
+    public WindowModule windowController;
+    public LoadingModule loadingController;
+    public ScreenTransitionModule screenTransitionController;
+    public NotificationModule notificationController;
     [LabelText("CG管理")]
-    public CGManager cgController;
+    public CGModule cgController;
 
     [Title("")]
     public CoroutineRunner coroutineRunner;
-    public AudioManager audioController;
-    public UpdateManager updateController;
+    public AudioModule audioController;
+    public UpdateModule updateController;
 
     [Title("")]
     [SerializeField, LabelText("框架运行时设置")]
     private FrameworkRuntimeSetting runtimeSetting;
+    private GameStartupStateMachine startupStateMachine;
     private static FrameworkManager instance;
     private static string initFinishLoadScene;
+    private static bool isFrameworkReady;
     public static Camera MainCamera { get { return instance.mainCamera; } }
     public static Camera UiCamera { get { return instance.uiCamera; } }
     public static FrameworkRuntimeSetting FrameworkSetting { get { return instance.runtimeSetting; } }
     public static LogLevel LogDisplay { get { return instance.runtimeSetting.logDisplay; } }
+    public static bool IsFrameworkReady { get { return isFrameworkReady; } }
     public static bool IsSaveDisabled { get { return instance.runtimeSetting.isSaveDisabled; } }
     public static int ArchiveSlotCount { get { return Mathf.Max(1, instance.runtimeSetting.archiveSlotCount); } }
     public static bool IsShowLogo { get { return instance.runtimeSetting.isShowLogo; } }
+    public static bool CheckForUpdatesOnStartup { get { return instance.runtimeSetting.checkForUpdatesOnStartup; } }
+
     private void Awake()
     {
         instance = this;
         DontDestroyOnLoad(gameObject);
-        StartFrameworkFlow().Forget();
+        StartGameFlow().Forget();
     }
 
     private void OnApplicationQuit()
     {
+        startupStateMachine?.Cancel();
         HotUpdateLoader.Quit();
         Hub.Quit();
     }
 
-    private async UniTaskVoid StartFrameworkFlow()
+    private async UniTaskVoid StartGameFlow()
     {
         try 
         {
-            await InitInfo();
+            startupStateMachine = new GameStartupStateMachine(this, CreateGameStartInfo());
+            await startupStateMachine.Run();
         }
         catch (Exception e)
         {
-            LogManager.LogError($"框架启动崩溃: {e}");
+            LogManager.LogError($"游戏启动失败: {e}");
         }
-    }
-
-    private async UniTask InitInfo()
-    {
-        await Hub.Init(instance);
-        Hub.ReadyRegisteredModules();
-        FrameworkInitFinish();
-        await HotUpdateLoader.Load();
-        await HotUpdateLoader.Init(CreateGameStartInfo());
-        await HotUpdateLoader.ReadyRegisteredModules();
-        await HotUpdateLoader.EnterGame();
-    }
-
-    private void FrameworkInitFinish()
-    {
-        isInitFinish = true;
-        LogManager.Log("框架初始化完成");
+        finally
+        {
+            startupStateMachine = null;
+        }
     }
 
     private GameStartInfo CreateGameStartInfo()
     {
-        return GameStartInfo.CreateGameStartInfo(initFinishLoadScene, IsShowLogo);
+        return new GameStartInfo(initFinishLoadScene, IsShowLogo, CheckForUpdatesOnStartup);
     }
 
     /// <summary>
@@ -100,5 +91,13 @@ public class FrameworkManager : MonoBehaviour
     public static void SetInitFinishLoadScene(string sceneName)
     {
         initFinishLoadScene = sceneName;
+    }
+
+    /// <summary>
+    /// 框架模块初始化完成
+    /// </summary>
+    internal static void MarkFrameworkReady()
+    {
+        isFrameworkReady = true;
     }
 }

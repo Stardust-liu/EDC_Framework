@@ -10,7 +10,7 @@ public class RedDotExample : MonoBehaviour
     public Button resetRedDotBtn;
 
     void Awake() {
-        if(FrameworkManager.isInitFinish){
+        if(FrameworkManager.IsFrameworkReady){
             ResetRedDot();
         }
     }

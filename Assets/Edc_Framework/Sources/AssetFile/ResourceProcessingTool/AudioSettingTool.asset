@@ -22,7 +22,8 @@ MonoBehaviour:
     PrefabModifications: []
     SerializationNodes: []
   highQualityPath_LL: []
-  highQualityPath_HL: []
+  highQualityPath_HL:
+  - Assets/Game/AVGDemo/Sources/Audio/HighQuality
   lowQualityPath_LL:
   - Assets/Game/Sources/Audio/HighQuality
   lowQualityPath_HL: []
