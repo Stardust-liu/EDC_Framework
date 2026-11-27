@@ -1,7 +1,0 @@
-SAVED_CAMERA_OK {"standalone_root_identity": true, "reopened_control_samples": [0.0, 0.37, 1.0, 0.15, 0.0], "two_axis_screen_hierarchy": true, "lens_mating_transform_valid": true, "zoom_and_hood_follow_camera_axis": true, "user_front_rim_preserved": true, "source_unchanged": true, "mesh_triangles": 10016}
-Blender 2.92.0 (hash 02948a2cab44 built 2021-02-25 09:31:14)
-Read blend: E:\GitHub\EDC_Framework\ArtSource\Props\LensHood\LensHood_WithLens.blend
-Read blend: E:\GitHub\EDC_Framework\ArtSource\Props\MirrorlessCamera\MirrorlessCamera_LowPoly.blend
-Read blend: E:\GitHub\EDC_Framework\ArtSource\Props\MirrorlessCamera\Camera_WithLensAndHood.blend
-
-Blender quit

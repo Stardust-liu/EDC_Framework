@@ -28,7 +28,8 @@ public static class HotUpdateEntry
             Hub.ScreenTransition.FadeOut(1.5f);
             return;
         }
-        Hub.View.ChangeView<MenuView_C>(() => Hub.ScreenTransition.FadeOut(1.5f));
+        // Hub.View.ChangeView<MenuView_C>(() => Hub.ScreenTransition.FadeOut(1.5f));
+        Hub.ScreenTransition.FadeOut(1.5f);
         //GameModule.StoryModule.Test();
     }
 

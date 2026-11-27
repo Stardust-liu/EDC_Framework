@@ -42,6 +42,7 @@ PlatformModules/             平台资源模块外部存放目录
 
 [EDC Framework Documentation](https://qazzxnq862.feishu.cn/wiki/space/7323485762769534979?ccm_open_type=lark_wiki_spaceLink&open_tab_from=wiki_home)
 
+UI 配置补充 [UI 面板子组件](docs/ui-panel-children.md)
 
 ## License
 

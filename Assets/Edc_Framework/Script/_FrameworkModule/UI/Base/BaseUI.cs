@@ -2,7 +2,7 @@ using System;
 using Cysharp.Threading.Tasks;
 using UnityEngine;
 
-public abstract class BaseUI : MonoBehaviour, IBaseUI, ISendCommand, ISendQuery, IBindEvent
+public abstract partial class BaseUI : MonoBehaviour, IBaseUI, ISendCommand, ISendQuery, IBindEvent
 {
 
     private BaseUITransition uiTransition;
@@ -31,7 +31,8 @@ public abstract class BaseUI : MonoBehaviour, IBaseUI, ISendCommand, ISendQuery,
         isShowFinished = false;
         isHideFinished = false;
         StartShow();
-        PlayShowAnimation();
+        NotifyUIChildren(ChildPanelState.Showing);
+        if (childPanelState == ChildPanelState.Showing) PlayShowAnimation();
     }
     void IBaseUI.Close(Action _hideFinishCallBack)
     {
@@ -39,11 +40,13 @@ public abstract class BaseUI : MonoBehaviour, IBaseUI, ISendCommand, ISendQuery,
         isShowFinished = false;
         isHideFinished = false;
         StartHide();
-        PlayHideAnimation();
+        NotifyUIChildren(ChildPanelState.Hiding);
+        if (childPanelState == ChildPanelState.Hiding) PlayHideAnimation();
     }
 
     void IBaseUI.DestroyPanel()
     {
+        NotifyUIChildren(ChildPanelState.Detached);
         DestroyPanel();
     }
 
@@ -88,6 +91,7 @@ public abstract class BaseUI : MonoBehaviour, IBaseUI, ISendCommand, ISendQuery,
         {
             isShowFinished = true;
             OnShowFinish();
+            NotifyUIChildren(ChildPanelState.Shown);
             showFinishCallBack_Anim?.Invoke();
             showFinishCallBack_Anim = null;
         }
@@ -111,6 +115,7 @@ public abstract class BaseUI : MonoBehaviour, IBaseUI, ISendCommand, ISendQuery,
         {
             isHideFinished = true;
             OnHideFinish();
+            NotifyUIChildren(ChildPanelState.Hidden);
             hideFinishCallBack_Anim?.Invoke();
             hideFinishCallBack_Anim = null;
         }
@@ -202,6 +207,18 @@ public abstract class BaseUI : MonoBehaviour, IBaseUI, ISendCommand, ISendQuery,
     protected virtual void Reset()
     {
         TryGetComponent(out uiTransition);
+        if (Application.isPlaying) return;
+
+        RefreshUIChildren();
+        // 已有子组件可能原先属于外层面板。添加新的面板组件后重新划分归属。
+        var parent = transform.parent;
+        if (parent == null) return;
+
+        var parentPanel = parent.GetComponentInParent<BaseUI>(true);
+        if (parentPanel != null)
+        {
+            parentPanel.RefreshUIChildren();
+        }
     }
 #endif
 }
